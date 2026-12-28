@@ -1,0 +1,1843 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>港澳信義會慕德中學（QMSS）越野隊｜2026–2027 賽事檢討及 2027–2028 戰略推算報告</title>
+<style>
+  :root {
+    --navy: #0f2942;
+    --navy-light: #1e4268;
+    --teal: #0d7a6f;
+    --teal-bg: #e6f5f3;
+    --amber: #b45309;
+    --amber-bg: #fef3c7;
+    --red: #b91c1c;
+    --red-bg: #fee2e2;
+    --blue: #1d4ed8;
+    --blue-bg: #dbeafe;
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  /* Header Hero */
+  .hero {
+    background: linear-gradient(135deg, #0b1f33 0%, #163b5c 55%, #0d5c57 100%);
+    color: #fff;
+    padding: 36px 24px 28px;
+    border-bottom: 4px solid #f59e0b;
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-tag {
+    display: inline-block;
+    background: rgba(245, 158, 11, 0.22);
+    border: 1px solid rgba(245, 158, 11, 0.6);
+    color: #fde68a;
+    padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+  }
+  .hero h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+  }
+  .hero p {
+    margin: 0;
+    color: #cbd5e1;
+    font-size: 15px;
+  }
+  /* Sticky Nav */
+  .topnav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(15,41,66,0.06);
+  }
+  .topnav-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    gap: 8px;
+    padding: 10px 20px;
+    overflow-x: auto;
+    align-items: center;
+  }
+  .tab-btn {
+    border: 1.5px solid #cbd5e1;
+    background: #f8fafc;
+    color: var(--navy);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 10px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .tab-btn:hover {
+    background: #e2e8f0;
+  }
+  .tab-btn.active {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+    box-shadow: 0 2px 6px rgba(15,41,66,0.2);
+  }
+  .tab-pane {
+    display: none;
+    animation: fadeIn 0.2s ease-out;
+  }
+  .tab-pane.active {
+    display: block;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .nav-actions {
+    margin-left: auto;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .ghost-btn {
+    background: #fff;
+    color: var(--navy);
+    border: 1px solid #cbd5e1;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .ghost-btn:hover { background: #f1f5f9; }
+  .print-btn {
+    background: var(--teal);
+    color: #fff;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .print-btn:hover { background: #0a635a; }
+
+  /* Layout */
+  .container {
+    max-width: 1180px;
+    margin: 26px auto 60px;
+    padding: 0 20px;
+  }
+  .section {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 26px 28px;
+    margin-bottom: 24px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 10px rgba(15,41,66,0.04);
+  }
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .section-header h2 {
+    margin: 0;
+    font-size: 20px;
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .sec-num {
+    background: var(--navy);
+    color: #fff;
+    font-size: 13px;
+    padding: 2px 9px;
+    border-radius: 6px;
+  }
+  .section-sub {
+    color: var(--muted);
+    font-size: 13px;
+  }
+  h3 {
+    color: var(--navy-light);
+    font-size: 16px;
+    margin: 22px 0 10px;
+    border-left: 4px solid var(--teal);
+    padding-left: 10px;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .kpi-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    position: relative;
+    overflow: hidden;
+  }
+  .kpi-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--navy);
+  }
+  .kpi-card.teal::before { background: var(--teal); }
+  .kpi-card.amber::before { background: #d97706; }
+  .kpi-card.red::before { background: var(--red); }
+  .kpi-label { font-size: 13px; color: var(--muted); font-weight: 600; }
+  .kpi-val { font-size: 26px; font-weight: 800; color: var(--navy); margin: 4px 0; }
+  .kpi-note { font-size: 12.5px; color: #475569; }
+
+  /* Callouts */
+  .callout {
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 14px;
+  }
+  .callout-teal { background: var(--teal-bg); border-left: 4px solid var(--teal); }
+  .callout-amber { background: var(--amber-bg); border-left: 4px solid #d97706; }
+  .callout-red { background: var(--red-bg); border-left: 4px solid var(--red); }
+  .callout-blue { background: var(--blue-bg); border-left: 4px solid var(--blue); }
+  .callout strong { color: #0f172a; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 12px 0;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  th {
+    background: #1e3a5f;
+    color: #fff;
+    font-weight: 600;
+    padding: 10px 10px;
+    text-align: center;
+    white-space: nowrap;
+  }
+  th.sortable {
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.15s;
+  }
+  th.sortable:hover {
+    background: #2b4f7c;
+  }
+  th.sortable .sort-icon {
+    display: inline-block;
+    margin-left: 4px;
+    font-size: 11px;
+    opacity: 0.55;
+  }
+  th.sortable.sort-asc .sort-icon,
+  th.sortable.sort-desc .sort-icon {
+    opacity: 1;
+    color: #fde68a;
+  }
+  td {
+    padding: 9px 10px;
+    border-bottom: 1px solid #edf2f7;
+    vertical-align: middle;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) { background: #fafcff; }
+  tr.medal-row { background: #ecfdf5 !important; }
+  tr.qm-row { background: #fffbeb !important; font-weight: 600; }
+  td.num { text-align: center; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sub-en { font-size: 11.5px; color: var(--muted); }
+  .sub-pct { font-size: 11.5px; color: var(--muted); }
+
+  /* Badges & Pills */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-green { background: #dcfce7; color: #166534; }
+  .badge-blue { background: #dbeafe; color: #1e40af; }
+  .badge-red { background: #fee2e2; color: #991b1b; }
+  .badge-amber { background: #fef3c7; color: #92400e; }
+  .medal {
+    display: inline-block;
+    background: #f59e0b;
+    color: #fff;
+    font-size: 11px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    margin-left: 4px;
+    font-weight: 700;
+  }
+  .grade-pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+  }
+  .pill-ba { background: #1e3a8a; }
+  .pill-bb { background: #0f766e; }
+  .pill-bc { background: #b45309; }
+  .pill-ga { background: #9d174d; }
+
+  /* Filter Buttons */
+  .filter-bar {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .filter-btn {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: var(--navy);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .filter-btn.active, .filter-btn:hover {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+
+  /* Two-column grid */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 18px;
+    margin: 14px 0;
+  }
+  .panel {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+  }
+  .panel h4 {
+    margin: 0 0 10px;
+    color: var(--navy);
+    font-size: 15px;
+  }
+  .panel ul {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13.5px;
+  }
+  .panel li { margin-bottom: 6px; }
+
+  /* Simulator Box */
+  .sim-box {
+    background: linear-gradient(135deg, #f0f9ff 0%, #f0fdf4 100%);
+    border: 1px solid #bae6fd;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-top: 16px;
+  }
+  .sim-controls {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .sim-controls label {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--navy);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .sim-controls select {
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #94a3b8;
+    font-family: inherit;
+    font-size: 13.5px;
+    background: #fff;
+  }
+  .sim-result {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    background: #fff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+  }
+  .sim-score {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--navy);
+  }
+
+  /* Chart SVG container */
+  .chart-box {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 14px 0;
+    overflow-x: auto;
+  }
+  .chart-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+
+  /* Timeline */
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .tl-item {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--teal);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .tl-phase { font-size: 12px; font-weight: 700; color: var(--teal); text-transform: uppercase; }
+  .tl-title { font-size: 15px; font-weight: 700; color: var(--navy); margin: 4px 0 8px; }
+  .tl-item ul { margin: 0; padding-left: 16px; font-size: 13px; color: #334155; }
+  .tl-item li { margin-bottom: 4px; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12.5px;
+    padding: 20px;
+  }
+
+  @media print {
+    .topnav, .filter-bar, .print-btn, .ghost-btn { display: none !important; }
+    body { background: #fff; }
+    .tab-pane { display: block !important; }
+    .section { box-shadow: none; break-inside: avoid; border: 1px solid #cbd5e1; }
+    .hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="hero-tag">HKSSF 港島及九龍地域中學校際越野比賽｜D3A3 專項戰略報告</span>
+    <h1>港澳信義會慕德中學（QMSS）越野隊<br>2026–2027 賽事全面檢討 ＆ 2027–2028 升班奪冠推算</h1>
+    <p>資料基準：2025–2026 及 2026–2027 連續兩屆全港九（D1–D3A4）12 份官方成績冊（逾 7,200 筆個人完賽紀錄、211 名 C→B 跨年追蹤樣本）及大棠賽道資訊</p>
+  </div>
+</header>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <button class="tab-btn active" onclick="switchTab('tab-review', this)">2026–2027 賽事檢討</button>
+    <button class="tab-btn" onclick="switchTab('tab-boys', this)">2027–2028 男子部署</button>
+    <button class="tab-btn" onclick="switchTab('tab-girls', this)">2027–2028 女子部署</button>
+    <button class="tab-btn" onclick="switchTab('tab-plan', this)">選拔標準 ＆ 訓練計劃</button>
+    <div class="nav-actions">
+      <button class="ghost-btn" id="toggleAllBtn" onclick="toggleShowAll()">全部展開</button>
+      <button class="print-btn" onclick="window.print()">列印 / PDF</button>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+
+  <!-- ==================== TAB 1: 2026-2027 賽事檢討 ==================== -->
+  <div id="tab-review" class="tab-pane active">
+
+  <!-- SECTION 1 -->
+  <section class="section" id="sec1">
+    <div class="section-header">
+      <h2><span class="sec-num">01</span> 2026–2027 賽事總結與得失檢討</h2>
+      <span class="section-sub">地點：大欖郊野公園大棠｜日期：2026 年 11 月 16–18 日</span>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">男子團體總成績（D3A3）</div>
+        <div class="kpi-val">第 4 名｜32 分</div>
+        <div class="kpi-note">與第 3 名 HKUGA、第 5 名 NCC 同分；距亞軍 ATS 僅差 4 分</div>
+      </div>
+      <div class="kpi-card teal">
+        <div class="kpi-label">分項團體獎盃</div>
+        <div class="kpi-val">2 座獎盃</div>
+        <div class="kpi-note">男丙亞軍（117 分）、男甲季軍（139 分）；男乙第 6（177 分同分惜負）</div>
+      </div>
+      <div class="kpi-card amber">
+        <div class="kpi-label">個人前十獎牌</div>
+        <div class="kpi-val">4 面獎牌</div>
+        <div class="kpi-note">梁鎧駿 BC #3、成鎮揚 BA #6、李卓謙 BC #8、孫培毅 BB #10</div>
+      </div>
+      <div class="kpi-card red">
+        <div class="kpi-label">女子團體總成績（D3A3）</div>
+        <div class="kpi-val">並列第 10｜4 分</div>
+        <div class="kpi-note">女甲 6 人全數完賽（第 7 名，隊距僅 2:20）；女乙、女丙未派隊</div>
+      </div>
+    </div>
+
+    <div class="chart-box">
+      <div class="chart-title">2026–2027 D3A3 男子團體總成績前六強積分結構（BA ＋ BB ＋ BC）</div>
+      <svg viewBox="0 0 760 210" width="100%" style="max-width:760px; display:block;">
+        <!-- Legend -->
+        <rect x="460" y="6" width="14" height="12" fill="#1e3a8a" rx="2"/><text x="480" y="16" font-size="12" fill="#334155">男甲 BA</text>
+        <rect x="545" y="6" width="14" height="12" fill="#0f766e" rx="2"/><text x="565" y="16" font-size="12" fill="#334155">男乙 BB</text>
+        <rect x="630" y="6" width="14" height="12" fill="#d97706" rx="2"/><text x="650" y="16" font-size="12" fill="#334155">男丙 BC</text>
+
+        <!-- Rows (scale: 1 pt = 11 px, x0 = 175) -->
+        <!-- PLKNPL: 14+18+12 = 44 -->
+        <text x="165" y="47" text-anchor="end" font-size="13" fill="#1e293b">#1 保良局顏寶鈴 (升D2)</text>
+        <rect x="175" y="32" width="154" height="20" fill="#1e3a8a" rx="2"/><text x="252" y="46" text-anchor="middle" font-size="11" fill="#fff">14</text>
+        <rect x="329" y="32" width="198" height="20" fill="#0f766e"/><text x="428" y="46" text-anchor="middle" font-size="11" fill="#fff">18</text>
+        <rect x="527" y="32" width="132" height="20" fill="#d97706" rx="2"/><text x="593" y="46" text-anchor="middle" font-size="11" fill="#fff">12</text>
+        <text x="668" y="47" font-size="13" font-weight="700" fill="#0f2942">44 分</text>
+
+        <!-- ATS: 18+10+8 = 36 -->
+        <text x="165" y="77" text-anchor="end" font-size="13" fill="#1e293b">#2 香港仔工業 (ATS)</text>
+        <rect x="175" y="62" width="198" height="20" fill="#1e3a8a" rx="2"/><text x="274" y="76" text-anchor="middle" font-size="11" fill="#fff">18</text>
+        <rect x="373" y="62" width="110" height="20" fill="#0f766e"/><text x="428" y="76" text-anchor="middle" font-size="11" fill="#fff">10</text>
+        <rect x="483" y="62" width="88" height="20" fill="#d97706" rx="2"/><text x="527" y="76" text-anchor="middle" font-size="11" fill="#fff">8</text>
+        <text x="580" y="77" font-size="13" font-weight="700" fill="#0f2942">36 分</text>
+
+        <!-- HKUGA: 2+12+18 = 32 -->
+        <text x="165" y="107" text-anchor="end" font-size="13" fill="#1e293b">#3 港大同學會 (HKUGA)</text>
+        <rect x="175" y="92" width="22" height="20" fill="#1e3a8a" rx="2"/><text x="186" y="106" text-anchor="middle" font-size="10" fill="#fff">2</text>
+        <rect x="197" y="92" width="132" height="20" fill="#0f766e"/><text x="263" y="106" text-anchor="middle" font-size="11" fill="#fff">12</text>
+        <rect x="329" y="92" width="198" height="20" fill="#d97706" rx="2"/><text x="428" y="106" text-anchor="middle" font-size="11" fill="#fff">18</text>
+        <text x="536" y="107" font-size="13" font-weight="700" fill="#0f2942">32 分</text>
+
+        <!-- QMSS: 12+6+14 = 32 -->
+        <rect x="6" y="118" width="748" height="28" fill="#fef3c7" rx="6"/>
+        <text x="165" y="137" text-anchor="end" font-size="13" font-weight="800" fill="#92400e">#4 慕德中學 (QMSS)</text>
+        <rect x="175" y="122" width="132" height="20" fill="#1e3a8a" rx="2"/><text x="241" y="136" text-anchor="middle" font-size="11" fill="#fff">12</text>
+        <rect x="307" y="122" width="66" height="20" fill="#0f766e"/><text x="340" y="136" text-anchor="middle" font-size="11" fill="#fff">6</text>
+        <rect x="373" y="122" width="154" height="20" fill="#d97706" rx="2"/><text x="450" y="136" text-anchor="middle" font-size="11" fill="#fff">14</text>
+        <text x="536" y="137" font-size="13" font-weight="800" fill="#92400e">32 分（同分第4）</text>
+
+        <!-- NCC: 8+14+10 = 32 -->
+        <text x="165" y="167" text-anchor="end" font-size="13" fill="#1e293b">#5 天主教新民 (NCC)</text>
+        <rect x="175" y="152" width="88" height="20" fill="#1e3a8a" rx="2"/><text x="219" y="166" text-anchor="middle" font-size="11" fill="#fff">8</text>
+        <rect x="263" y="152" width="154" height="20" fill="#0f766e"/><text x="340" y="166" text-anchor="middle" font-size="11" fill="#fff">14</text>
+        <rect x="417" y="152" width="110" height="20" fill="#d97706" rx="2"/><text x="472" y="166" text-anchor="middle" font-size="11" fill="#fff">10</text>
+        <text x="536" y="167" font-size="13" font-weight="700" fill="#0f2942">32 分</text>
+
+        <!-- CYT: 10+4+1 = 15 -->
+        <text x="165" y="197" text-anchor="end" font-size="13" fill="#1e293b">#6 鄭裕彤 (CYT)</text>
+        <rect x="175" y="182" width="110" height="20" fill="#1e3a8a" rx="2"/><text x="230" y="196" text-anchor="middle" font-size="11" fill="#fff">10</text>
+        <rect x="285" y="182" width="44" height="20" fill="#0f766e"/><text x="307" y="196" text-anchor="middle" font-size="11" fill="#fff">4</text>
+        <rect x="329" y="182" width="11" height="20" fill="#d97706" rx="2"/>
+        <text x="350" y="197" font-size="13" font-weight="700" fill="#0f2942">15 分</text>
+      </svg>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h4>本屆三大亮點（優勢）</h4>
+        <ul>
+          <li><strong>三組無斷層的競爭力</strong>：32 分放在 D3A2 已足以並列冠軍、在 D3A4 亦足以並列亞軍，證明慕德男隊已達 D3 前列水平。</li>
+          <li><strong>男丙黃金梯隊成型</strong>：奪得 D3A3 亞軍（117 分）；梁鎧駿（15:02.87，全港九前 6.2%）及李卓謙（16:27.86）展現極佳長跑潛質。</li>
+          <li><strong>全員完賽與女子團隊凝聚力</strong>：24 名參賽學生 100% 完賽；女甲 6 名隊員首尾僅差 2 分 20 秒，其中兩名後棒更跑出負分段。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>本屆三大失分痛點（待改善）</h4>
+        <ul>
+          <li><strong>男乙同分惜負丟失季軍</strong>：男乙與第 5 名 ASMS 同得 177 分，僅因後備比較排第 6（6 分 vs 8 分）——少拿這 2 分直接令男團失去獨佔總季軍的機會。</li>
+          <li><strong>關鍵主力「前快後崩」</strong>：男甲張學能前段與成鎮揚同步，後段掉速以 7 秒之差失獎牌；男乙施諾衡、林誠躍前段跟上林睿濠，後段卻慢 2.5–3.7 分鐘。</li>
+          <li><strong>女子梯隊不完整</strong>：欠缺女乙、女丙兩組，令女子總成績停留在 4 分（並列第 10）。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section class="section" id="sec2">
+    <div class="section-header">
+      <h2><span class="sec-num">02</span> 本校 24 名跑手成績與分段配速診斷</h2>
+      <span class="section-sub">6.0 km（Point G）前十中位數後/前比 ≈ 1.21–1.22｜4.2 km（Point D）前十中位數 ≈ 0.98–1.03</span>
+    </div>
+
+    <div class="filter-bar" style="align-items:center;">
+      <button class="filter-btn active" onclick="filterGrade('ALL', this)">全部（24人）</button>
+      <button class="filter-btn" onclick="filterGrade('BA', this)">男子甲組 BA（6人）</button>
+      <button class="filter-btn" onclick="filterGrade('BB', this)">男子乙組 BB（6人）</button>
+      <button class="filter-btn" onclick="filterGrade('BC', this)">男子丙組 BC（6人）</button>
+      <button class="filter-btn" onclick="filterGrade('GA', this)">女子甲組 GA（6人）</button>
+      <span style="margin-left:auto; font-size:12.5px; color:var(--muted);">點擊表格標題欄可自由升冪／降冪排序</span>
+    </div>
+
+    <div class="table-wrap">
+      <table id="qmTable">
+        <thead>
+          <tr>
+            <th class="sortable" data-type="num" onclick="sortQmTable(0, this)">組別<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="num" onclick="sortQmTable(1, this)">棒次<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="str" onclick="sortQmTable(2, this)">姓名<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="num" onclick="sortQmTable(3, this)">D3A3 名次<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="num" onclick="sortQmTable(4, this)">官方時間<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="num" onclick="sortQmTable(5, this)">前段 (G/D)<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="num" onclick="sortQmTable(6, this)">後段<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="num" onclick="sortQmTable(7, this)">後/前比<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="str" onclick="sortQmTable(8, this)">配速判讀<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="num" onclick="sortQmTable(9, this)">平均配速<span class="sort-icon">↕</span></th>
+            <th class="sortable" data-type="num" onclick="sortQmTable(10, this)">全港九百分位<span class="sort-icon">↕</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          
+        <tr data-grade="BA" class="medal-row">
+          <td data-val="0"><span class="grade-pill pill-ba">BA</span></td>
+          <td data-val="1">第 1 棒</td>
+          <td data-val="成鎮揚"><strong>成鎮揚</strong><br><span class="sub-en">Shing, Chun Yeung</span></td>
+          <td class="num" data-val="6"><strong>#6</strong> <span class="medal">獎牌</span></td>
+          <td class="num" data-val="1457.378"><strong>24:17.38</strong></td>
+          <td class="num" data-val="654.715">10:54.72</td>
+          <td class="num" data-val="802.663">13:22.66</td>
+          <td class="num" data-val="1.226"><strong>1.226</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="242.9">4:02.9/km</td>
+          <td class="num" data-val="0.1425">102 / 716 <span class="sub-pct">(14.2%)</span></td>
+        </tr>
+
+        <tr data-grade="BA" class="">
+          <td data-val="0"><span class="grade-pill pill-ba">BA</span></td>
+          <td data-val="2">第 2 棒</td>
+          <td data-val="張學能"><strong>張學能</strong><br><span class="sub-en">Cheung Hok Nang</span></td>
+          <td class="num" data-val="12"><strong>#12</strong></td>
+          <td class="num" data-val="1551.808"><strong>25:51.81</strong></td>
+          <td class="num" data-val="656.331">10:56.33</td>
+          <td class="num" data-val="893.322">14:53.32</td>
+          <td class="num" data-val="1.361"><strong>1.361</strong></td>
+          <td data-val="<span class="badge badge-red">後程掉速</span>"><span class="badge badge-red">後程掉速</span></td>
+          <td class="num" data-val="258.28">4:18.3/km</td>
+          <td class="num" data-val="0.2598">186 / 716 <span class="sub-pct">(26.0%)</span></td>
+        </tr>
+
+        <tr data-grade="BA" class="">
+          <td data-val="0"><span class="grade-pill pill-ba">BA</span></td>
+          <td data-val="3">第 3 棒</td>
+          <td data-val="何綽朗"><strong>何綽朗</strong><br><span class="sub-en">Ho, Cheuk Long</span></td>
+          <td class="num" data-val="31"><strong>#31</strong></td>
+          <td class="num" data-val="1698.187"><strong>28:18.19</strong></td>
+          <td class="num" data-val="737.428">12:17.43</td>
+          <td class="num" data-val="957.531">15:57.53</td>
+          <td class="num" data-val="1.298"><strong>1.298</strong></td>
+          <td data-val="<span class="badge badge-red">後程掉速</span>"><span class="badge badge-red">後程掉速</span></td>
+          <td class="num" data-val="282.49">4:42.5/km</td>
+          <td class="num" data-val="0.4749">340 / 716 <span class="sub-pct">(47.5%)</span></td>
+        </tr>
+
+        <tr data-grade="BA" class="">
+          <td data-val="0"><span class="grade-pill pill-ba">BA</span></td>
+          <td data-val="4">第 4 棒</td>
+          <td data-val="陳柏宇"><strong>陳柏宇</strong><br><span class="sub-en">Chan, Pak Yu</span></td>
+          <td class="num" data-val="36"><strong>#36</strong></td>
+          <td class="num" data-val="1716.215"><strong>28:36.21</strong></td>
+          <td class="num" data-val="749.261">12:29.26</td>
+          <td class="num" data-val="962.952">16:02.95</td>
+          <td class="num" data-val="1.285"><strong>1.285</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="285.37">4:45.4/km</td>
+          <td class="num" data-val="0.507">363 / 716 <span class="sub-pct">(50.7%)</span></td>
+        </tr>
+
+        <tr data-grade="BA" class="">
+          <td data-val="0"><span class="grade-pill pill-ba">BA</span></td>
+          <td data-val="5">第 5 棒</td>
+          <td data-val="黃浩鋒"><strong>黃浩鋒</strong><br><span class="sub-en">Wong Ho Fung</span></td>
+          <td class="num" data-val="54"><strong>#54</strong></td>
+          <td class="num" data-val="1788.28"><strong>29:48.28</strong></td>
+          <td class="num" data-val="804.876">13:24.88</td>
+          <td class="num" data-val="976.152">16:16.15</td>
+          <td class="num" data-val="1.213"><strong>1.213</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="296.84">4:56.8/km</td>
+          <td class="num" data-val="0.6145">440 / 716 <span class="sub-pct">(61.5%)</span></td>
+        </tr>
+
+        <tr data-grade="BA" class="">
+          <td data-val="0"><span class="grade-pill pill-ba">BA</span></td>
+          <td data-val="6">第 6 棒（後備）</td>
+          <td data-val="沈柏綸"><strong>沈柏綸</strong><br><span class="sub-en">Shum Pak Lun</span></td>
+          <td class="num" data-val="73"><strong>#73</strong></td>
+          <td class="num" data-val="1930.356"><strong>32:10.36</strong></td>
+          <td class="num" data-val="833.392">13:53.39</td>
+          <td class="num" data-val="1091.019">18:11.02</td>
+          <td class="num" data-val="1.309"><strong>1.309</strong></td>
+          <td data-val="<span class="badge badge-red">後程掉速</span>"><span class="badge badge-red">後程掉速</span></td>
+          <td class="num" data-val="320.74">5:20.7/km</td>
+          <td class="num" data-val="0.7933">568 / 716 <span class="sub-pct">(79.3%)</span></td>
+        </tr>
+
+        <tr data-grade="BB" class="medal-row">
+          <td data-val="1"><span class="grade-pill pill-bb">BB</span></td>
+          <td data-val="1">第 1 棒</td>
+          <td data-val="孫培毅"><strong>孫培毅</strong><br><span class="sub-en">Sun Peiyi</span></td>
+          <td class="num" data-val="10"><strong>#10</strong> <span class="medal">獎牌</span></td>
+          <td class="num" data-val="1561.07"><strong>26:01.07</strong></td>
+          <td class="num" data-val="698.532">11:38.53</td>
+          <td class="num" data-val="862.538">14:22.54</td>
+          <td class="num" data-val="1.235"><strong>1.235</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="260.18">4:20.2/km</td>
+          <td class="num" data-val="0.1827">133 / 728 <span class="sub-pct">(18.3%)</span></td>
+        </tr>
+
+        <tr data-grade="BB" class="">
+          <td data-val="1"><span class="grade-pill pill-bb">BB</span></td>
+          <td data-val="2">第 2 棒</td>
+          <td data-val="林睿濠"><strong>林睿濠</strong><br><span class="sub-en">Lam Yui Ho</span></td>
+          <td class="num" data-val="26"><strong>#26</strong></td>
+          <td class="num" data-val="1687.539"><strong>28:07.54</strong></td>
+          <td class="num" data-val="796.857">13:16.86</td>
+          <td class="num" data-val="888.299">14:48.30</td>
+          <td class="num" data-val="1.115"><strong>1.115</strong></td>
+          <td data-val="<span class="badge badge-green">後程強勁</span>"><span class="badge badge-green">後程強勁</span></td>
+          <td class="num" data-val="280.86">4:40.9/km</td>
+          <td class="num" data-val="0.3723">271 / 728 <span class="sub-pct">(37.2%)</span></td>
+        </tr>
+
+        <tr data-grade="BB" class="">
+          <td data-val="1"><span class="grade-pill pill-bb">BB</span></td>
+          <td data-val="3">第 3 棒</td>
+          <td data-val="林瑋聯"><strong>林瑋聯</strong><br><span class="sub-en">Lam William</span></td>
+          <td class="num" data-val="28"><strong>#28</strong></td>
+          <td class="num" data-val="1701.186"><strong>28:21.19</strong></td>
+          <td class="num" data-val="797.33">13:17.33</td>
+          <td class="num" data-val="900.086">15:00.09</td>
+          <td class="num" data-val="1.129"><strong>1.129</strong></td>
+          <td data-val="<span class="badge badge-green">後程強勁</span>"><span class="badge badge-green">後程強勁</span></td>
+          <td class="num" data-val="282.9">4:42.9/km</td>
+          <td class="num" data-val="0.3929">286 / 728 <span class="sub-pct">(39.3%)</span></td>
+        </tr>
+
+        <tr data-grade="BB" class="">
+          <td data-val="1"><span class="grade-pill pill-bb">BB</span></td>
+          <td data-val="4">第 4 棒</td>
+          <td data-val="施諾衡"><strong>施諾衡</strong><br><span class="sub-en">Sze, Nok Hang Clinton</span></td>
+          <td class="num" data-val="50"><strong>#50</strong></td>
+          <td class="num" data-val="1843.367"><strong>30:43.37</strong></td>
+          <td class="num" data-val="794.647">13:14.65</td>
+          <td class="num" data-val="1043.265">17:23.27</td>
+          <td class="num" data-val="1.313"><strong>1.313</strong></td>
+          <td data-val="<span class="badge badge-red">後程掉速</span>"><span class="badge badge-red">後程掉速</span></td>
+          <td class="num" data-val="306.32">5:06.3/km</td>
+          <td class="num" data-val="0.5838">425 / 728 <span class="sub-pct">(58.4%)</span></td>
+        </tr>
+
+        <tr data-grade="BB" class="">
+          <td data-val="1"><span class="grade-pill pill-bb">BB</span></td>
+          <td data-val="5">第 5 棒</td>
+          <td data-val="林誠躍"><strong>林誠躍</strong><br><span class="sub-en">Lin Shing Yeuk</span></td>
+          <td class="num" data-val="63"><strong>#63</strong></td>
+          <td class="num" data-val="1917.418"><strong>31:57.42</strong></td>
+          <td class="num" data-val="801.058">13:21.06</td>
+          <td class="num" data-val="1110.286">18:30.29</td>
+          <td class="num" data-val="1.386"><strong>1.386</strong></td>
+          <td data-val="<span class="badge badge-red">後程掉速</span>"><span class="badge badge-red">後程掉速</span></td>
+          <td class="num" data-val="318.56">5:18.6/km</td>
+          <td class="num" data-val="0.6813">496 / 728 <span class="sub-pct">(68.1%)</span></td>
+        </tr>
+
+        <tr data-grade="BB" class="">
+          <td data-val="1"><span class="grade-pill pill-bb">BB</span></td>
+          <td data-val="6">第 6 棒（後備）</td>
+          <td data-val="李浚希"><strong>李浚希</strong><br><span class="sub-en">Lee Chun Hei</span></td>
+          <td class="num" data-val="86"><strong>#86</strong></td>
+          <td class="num" data-val="2086.651"><strong>34:46.65</strong></td>
+          <td class="num" data-val="879.504">14:39.50</td>
+          <td class="num" data-val="1198.819">19:58.82</td>
+          <td class="num" data-val="1.363"><strong>1.363</strong></td>
+          <td data-val="<span class="badge badge-red">後程掉速</span>"><span class="badge badge-red">後程掉速</span></td>
+          <td class="num" data-val="346.39">5:46.4/km</td>
+          <td class="num" data-val="0.842">613 / 728 <span class="sub-pct">(84.2%)</span></td>
+        </tr>
+
+        <tr data-grade="BC" class="medal-row">
+          <td data-val="2"><span class="grade-pill pill-bc">BC</span></td>
+          <td data-val="1">第 1 棒</td>
+          <td data-val="梁鎧駿"><strong>梁鎧駿</strong><br><span class="sub-en">Leung Hoi Chun</span></td>
+          <td class="num" data-val="3"><strong>#3</strong> <span class="medal">獎牌</span></td>
+          <td class="num" data-val="902.868"><strong>15:02.87</strong></td>
+          <td class="num" data-val="469.311">07:49.31</td>
+          <td class="num" data-val="433.557">07:13.56</td>
+          <td class="num" data-val="0.924"><strong>0.924</strong></td>
+          <td data-val="<span class="badge badge-green">負分段加速</span>"><span class="badge badge-green">負分段加速</span></td>
+          <td class="num" data-val="214.97">3:35.0/km</td>
+          <td class="num" data-val="0.0623">39 / 626 <span class="sub-pct">(6.2%)</span></td>
+        </tr>
+
+        <tr data-grade="BC" class="medal-row">
+          <td data-val="2"><span class="grade-pill pill-bc">BC</span></td>
+          <td data-val="2">第 2 棒</td>
+          <td data-val="李卓謙"><strong>李卓謙</strong><br><span class="sub-en">Li Cheuk Him</span></td>
+          <td class="num" data-val="8"><strong>#8</strong> <span class="medal">獎牌</span></td>
+          <td class="num" data-val="987.86"><strong>16:27.86</strong></td>
+          <td class="num" data-val="488.806">08:08.81</td>
+          <td class="num" data-val="498.377">08:18.38</td>
+          <td class="num" data-val="1.02"><strong>1.020</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="235.04">3:55.0/km</td>
+          <td class="num" data-val="0.2045">128 / 626 <span class="sub-pct">(20.4%)</span></td>
+        </tr>
+
+        <tr data-grade="BC" class="">
+          <td data-val="2"><span class="grade-pill pill-bc">BC</span></td>
+          <td data-val="3">第 3 棒</td>
+          <td data-val="林恩樂"><strong>林恩樂</strong><br><span class="sub-en">Lam, Yan Lok</span></td>
+          <td class="num" data-val="23"><strong>#23</strong></td>
+          <td class="num" data-val="1069.568"><strong>17:49.57</strong></td>
+          <td class="num" data-val="548.837">09:08.84</td>
+          <td class="num" data-val="514.833">08:34.83</td>
+          <td class="num" data-val="0.938"><strong>0.938</strong></td>
+          <td data-val="<span class="badge badge-green">負分段加速</span>"><span class="badge badge-green">負分段加速</span></td>
+          <td class="num" data-val="253.25">4:13.2/km</td>
+          <td class="num" data-val="0.3802">238 / 626 <span class="sub-pct">(38.0%)</span></td>
+        </tr>
+
+        <tr data-grade="BC" class="">
+          <td data-val="2"><span class="grade-pill pill-bc">BC</span></td>
+          <td data-val="4">第 4 棒</td>
+          <td data-val="余恬孜"><strong>余恬孜</strong><br><span class="sub-en">Yue, Tim Tsz</span></td>
+          <td class="num" data-val="28"><strong>#28</strong></td>
+          <td class="num" data-val="1089.352"><strong>18:09.35</strong></td>
+          <td class="num" data-val="537.199">08:57.20</td>
+          <td class="num" data-val="548.677">09:08.68</td>
+          <td class="num" data-val="1.021"><strong>1.021</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="258.54">4:18.5/km</td>
+          <td class="num" data-val="0.4377">274 / 626 <span class="sub-pct">(43.8%)</span></td>
+        </tr>
+
+        <tr data-grade="BC" class="">
+          <td data-val="2"><span class="grade-pill pill-bc">BC</span></td>
+          <td data-val="5">第 5 棒</td>
+          <td data-val="郭銘津"><strong>郭銘津</strong><br><span class="sub-en">Kwok, Ming Chun</span></td>
+          <td class="num" data-val="55"><strong>#55</strong></td>
+          <td class="num" data-val="1286.341"><strong>21:26.34</strong></td>
+          <td class="num" data-val="619.575">10:19.58</td>
+          <td class="num" data-val="659.502">10:59.50</td>
+          <td class="num" data-val="1.064"><strong>1.064</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="304.54">5:04.5/km</td>
+          <td class="num" data-val="0.7572">474 / 626 <span class="sub-pct">(75.7%)</span></td>
+        </tr>
+
+        <tr data-grade="BC" class="">
+          <td data-val="2"><span class="grade-pill pill-bc">BC</span></td>
+          <td data-val="6">第 6 棒（後備）</td>
+          <td data-val="黎俊宏"><strong>黎俊宏</strong><br><span class="sub-en">Lai, Chun Wang</span></td>
+          <td class="num" data-val="76"><strong>#76</strong></td>
+          <td class="num" data-val="1375.491"><strong>22:55.49</strong></td>
+          <td class="num" data-val="581.46">09:41.46</td>
+          <td class="num" data-val="789.487">13:09.49</td>
+          <td class="num" data-val="1.358"><strong>1.358</strong></td>
+          <td data-val="<span class="badge badge-red">後程掉速</span>"><span class="badge badge-red">後程掉速</span></td>
+          <td class="num" data-val="326.42">5:26.4/km</td>
+          <td class="num" data-val="0.8562">536 / 626 <span class="sub-pct">(85.6%)</span></td>
+        </tr>
+
+        <tr data-grade="GA" class="">
+          <td data-val="3"><span class="grade-pill pill-ga">GA</span></td>
+          <td data-val="1">第 1 棒</td>
+          <td data-val="黎鎧滺"><strong>黎鎧滺</strong><br><span class="sub-en">Lai Hoi Yau Carina</span></td>
+          <td class="num" data-val="22"><strong>#22</strong></td>
+          <td class="num" data-val="1272.167"><strong>21:12.17</strong></td>
+          <td class="num" data-val="610.553">10:10.55</td>
+          <td class="num" data-val="659.073">10:59.07</td>
+          <td class="num" data-val="1.079"><strong>1.079</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="302.29">5:02.3/km</td>
+          <td class="num" data-val="0.4047">206 / 509 <span class="sub-pct">(40.5%)</span></td>
+        </tr>
+
+        <tr data-grade="GA" class="">
+          <td data-val="3"><span class="grade-pill pill-ga">GA</span></td>
+          <td data-val="2">第 2 棒</td>
+          <td data-val="楊安茹"><strong>楊安茹</strong><br><span class="sub-en">Yang On Yu</span></td>
+          <td class="num" data-val="26"><strong>#26</strong></td>
+          <td class="num" data-val="1289.196"><strong>21:29.20</strong></td>
+          <td class="num" data-val="622.386">10:22.39</td>
+          <td class="num" data-val="666.81">11:06.81</td>
+          <td class="num" data-val="1.071"><strong>1.071</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="306.95">5:06.9/km</td>
+          <td class="num" data-val="0.4381">223 / 509 <span class="sub-pct">(43.8%)</span></td>
+        </tr>
+
+        <tr data-grade="GA" class="">
+          <td data-val="3"><span class="grade-pill pill-ga">GA</span></td>
+          <td data-val="3">第 3 棒</td>
+          <td data-val="王欣恩"><strong>王欣恩</strong><br><span class="sub-en">Wong, Yan Yan</span></td>
+          <td class="num" data-val="29"><strong>#29</strong></td>
+          <td class="num" data-val="1328.332"><strong>22:08.33</strong></td>
+          <td class="num" data-val="657.495">10:57.50</td>
+          <td class="num" data-val="666.42">11:06.42</td>
+          <td class="num" data-val="1.014"><strong>1.014</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="315.22">5:15.2/km</td>
+          <td class="num" data-val="0.5187">264 / 509 <span class="sub-pct">(51.9%)</span></td>
+        </tr>
+
+        <tr data-grade="GA" class="">
+          <td data-val="3"><span class="grade-pill pill-ga">GA</span></td>
+          <td data-val="4">第 4 棒</td>
+          <td data-val="譚可馨"><strong>譚可馨</strong><br><span class="sub-en">Tam Ho Hing</span></td>
+          <td class="num" data-val="37"><strong>#37</strong></td>
+          <td class="num" data-val="1370.33"><strong>22:50.33</strong></td>
+          <td class="num" data-val="654.435">10:54.43</td>
+          <td class="num" data-val="707.753">11:47.75</td>
+          <td class="num" data-val="1.081"><strong>1.081</strong></td>
+          <td data-val="<span class="badge badge-blue">配速平穩</span>"><span class="badge badge-blue">配速平穩</span></td>
+          <td class="num" data-val="324.33">5:24.3/km</td>
+          <td class="num" data-val="0.5855">298 / 509 <span class="sub-pct">(58.6%)</span></td>
+        </tr>
+
+        <tr data-grade="GA" class="">
+          <td data-val="3"><span class="grade-pill pill-ga">GA</span></td>
+          <td data-val="5">第 5 棒</td>
+          <td data-val="袁穎蕎"><strong>袁穎蕎</strong><br><span class="sub-en">Yuen Wing Kiu Vincy</span></td>
+          <td class="num" data-val="39"><strong>#39</strong></td>
+          <td class="num" data-val="1377.423"><strong>22:57.42</strong></td>
+          <td class="num" data-val="703.877">11:43.88</td>
+          <td class="num" data-val="666.237">11:06.24</td>
+          <td class="num" data-val="0.947"><strong>0.947</strong></td>
+          <td data-val="<span class="badge badge-green">負分段加速</span>"><span class="badge badge-green">負分段加速</span></td>
+          <td class="num" data-val="326.22">5:26.2/km</td>
+          <td class="num" data-val="0.6051">308 / 509 <span class="sub-pct">(60.5%)</span></td>
+        </tr>
+
+        <tr data-grade="GA" class="">
+          <td data-val="3"><span class="grade-pill pill-ga">GA</span></td>
+          <td data-val="6">第 6 棒（後備）</td>
+          <td data-val="鄭得生"><strong>鄭得生</strong><br><span class="sub-en">Cheng, Tak Sang</span></td>
+          <td class="num" data-val="42"><strong>#42</strong></td>
+          <td class="num" data-val="1412.405"><strong>23:32.40</strong></td>
+          <td class="num" data-val="716.484">11:56.48</td>
+          <td class="num" data-val="690.069">11:30.07</td>
+          <td class="num" data-val="0.963"><strong>0.963</strong></td>
+          <td data-val="<span class="badge badge-green">負分段加速</span>"><span class="badge badge-green">負分段加速</span></td>
+          <td class="num" data-val="334.89">5:34.9/km</td>
+          <td class="num" data-val="0.6582">335 / 509 <span class="sub-pct">(65.8%)</span></td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section class="section" id="sec3">
+    <div class="section-header">
+      <h2><span class="sec-num">03</span> 跨組別（D1–D3A4）基準定位與等效排名</h2>
+      <span class="section-sub">以本校各組別最快跑手代入全港九各賽區完賽名單</span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>組別（QMSS 最快時間）</th>
+            <th>D1 等效排名</th>
+            <th>D2 等效排名</th>
+            <th>D3A1 等效排名</th>
+            <th>D3A2 等效排名</th>
+            <th>D3A3（本校實際）</th>
+            <th>D3A4 等效排名</th>
+            <th>全港九合計</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>男子甲組</strong>（成鎮揚 24:17.38）</td>
+            <td class="num">第 53 / 109 名</td>
+            <td class="num">第 14 / 120 名</td>
+            <td class="num">第 10 / 124 名</td>
+            <td class="num">第 13 / 134 名</td>
+            <td class="num"><strong>第 6 / 114 名</strong></td>
+            <td class="num">第 11 / 120 名</td>
+            <td class="num">第 102 / 716 名</td>
+          </tr>
+          <tr>
+            <td><strong>男子乙組</strong>（孫培毅 26:01.07）</td>
+            <td class="num">第 65 / 107 名</td>
+            <td class="num">第 15 / 122 名</td>
+            <td class="num">第 14 / 111 名</td>
+            <td class="num">第 15 / 142 名</td>
+            <td class="num"><strong>第 10 / 122 名</strong></td>
+            <td class="num">第 19 / 129 名</td>
+            <td class="num">第 133 / 728 名</td>
+          </tr>
+          <tr class="medal-row">
+            <td><strong>男子丙組</strong>（梁鎧駿 15:02.87）</td>
+            <td class="num"><strong>第 27 / 101 名</strong></td>
+            <td class="num"><strong>第 4 / 123 名</strong></td>
+            <td class="num">第 4 / 98 名</td>
+            <td class="num">第 3 / 110 名</td>
+            <td class="num"><strong>第 3 / 100 名</strong></td>
+            <td class="num">第 3 / 99 名</td>
+            <td class="num"><strong>第 39 / 626 名</strong></td>
+          </tr>
+          <tr>
+            <td><strong>女子甲組</strong>（黎鎧滺 21:12.17）</td>
+            <td class="num">第 79 / 106 名</td>
+            <td class="num">第 53 / 105 名</td>
+            <td class="num">第 17 / 62 名</td>
+            <td class="num">第 26 / 93 名</td>
+            <td class="num"><strong>第 22 / 60 名</strong></td>
+            <td class="num">第 14 / 88 名</td>
+            <td class="num">第 206 / 509 名</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  </div><!-- /tab-review -->
+
+  <!-- ==================== TAB 2: 2027-2028 男子部署 ==================== -->
+  <div id="tab-boys" class="tab-pane">
+
+  <!-- SECTION 4 -->
+  <section class="section" id="sec4">
+    <div class="section-header">
+      <h2><span class="sec-num">04</span> 25/26 → 26/27 跨年度大棠上斜實測模型（C Grade 升 B Grade）</h2>
+      <span class="section-sub">全港九 211 名「同一跑手」由 4.2 km 升上 6.0 km 實戰追蹤</span>
+    </div>
+
+    <div class="callout callout-amber">
+      <strong>大棠 6.0 km 上斜懲罰效應：</strong>純平路距離倍數僅 <code>1.429</code>（平路 Riegel 疲勞公式約 <code>×1.46</code>），但全港九 211 名真實跨年跑手的中位數倍數高達 <strong><code>×1.638</code></strong>（IQR <code>1.569–1.762</code>）。主因是 6.0 km 路線多出 <code>Point C → E → F → G</code> 的長上斜路段，令每公里配速變慢 <strong>+26 至 +47 秒/km</strong>。此外，D1 跑手中位數為 <code>×1.580</code>，但 D3A3 跑手中位數高達 <strong><code>×1.773</code></strong>——顯示上斜耐力訓練不足會造成劇烈掉速。
+    </div>
+
+    <div class="grid-2">
+      <div class="table-wrap" style="margin:0;">
+        <table>
+          <thead>
+            <tr>
+              <th>25/26 丙組水平 (4.2km)</th>
+              <th>樣本數</th>
+              <th>中位數倍數</th>
+              <th>IQR (25%–75%)</th>
+              <th>配速變慢</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>頂尖組 (&lt;15:30)</strong></td><td class="num">17</td><td class="num"><strong>×1.601</strong></td><td class="num">1.579–1.693</td><td class="num">+26.4s/km</td></tr>
+            <tr><td><strong>前段組 (15:30–16:30)</strong></td><td class="num">51</td><td class="num"><strong>×1.628</strong></td><td class="num">1.580–1.720</td><td class="num">+32.1s/km</td></tr>
+            <tr><td>中前段 (16:30–18:00)</td><td class="num">65</td><td class="num">×1.655</td><td class="num">1.569–1.783</td><td class="num">+39.2s/km</td></tr>
+            <tr><td>中段組 (18:00–20:00)</td><td class="num">55</td><td class="num">×1.691</td><td class="num">1.553–1.824</td><td class="num">+47.2s/km</td></tr>
+            <tr><td>後段組 (&gt;20:00)</td><td class="num">23</td><td class="num">×1.597</td><td class="num">1.534–1.723</td><td class="num">+37.6s/km</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap" style="margin:0;">
+        <table>
+          <thead>
+            <tr>
+              <th>本校升乙組主力</th>
+              <th>理想 (25%)</th>
+              <th>最可能 (中位)</th>
+              <th>耐力不足 (75%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="medal-row">
+              <td><strong>梁鎧駿</strong><br><span class="sub-en">26/27 BC: 15:02.87</span></td>
+              <td class="num"><strong>23:45</strong><br><span class="sub-pct">×1.579 (#2)</span></td>
+              <td class="num"><strong>24:06</strong><br><span class="sub-pct">×1.601 (#2)</span></td>
+              <td class="num">25:28<br><span class="sub-pct">×1.693 (#6)</span></td>
+            </tr>
+            <tr>
+              <td><strong>李卓謙</strong><br><span class="sub-en">26/27 BC: 16:27.86</span></td>
+              <td class="num"><strong>26:01</strong><br><span class="sub-pct">×1.580 (#10)</span></td>
+              <td class="num"><strong>26:48</strong><br><span class="sub-pct">×1.628 (#16)</span></td>
+              <td class="num">28:19<br><span class="sub-pct">×1.720 (#28)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 -->
+  <section class="section" id="sec5">
+    <div class="section-header">
+      <h2><span class="sec-num">05</span> 2027–2028 對手球探報告與男甲奪冠模擬</h2>
+      <span class="section-sub">D3A3 男甲冠軍 = 直接獲邀參加全港學界精英越野賽（須至少 6 人出賽）</span>
+    </div>
+
+    <h3>一、D3A3 主要對手跨年陣容變動盤點（25/26 → 26/27 → 27/28）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>對手學校</th>
+            <th>26/27 BA (6人)<br>畢業 / 留隊 / 未知</th>
+            <th>26/27 BB<br>升BA / 留BB / 未知</th>
+            <th>27/28 確定男甲核心班底（26/27 6km 實測時間）</th>
+            <th>下屆威脅評估</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="qm-row">
+            <td><strong>NCC（天主教新民）</strong></td>
+            <td class="num">3 / <strong>2</strong> / 1</td>
+            <td class="num"><strong>4</strong> / 2 / 0</td>
+            <td><strong>6 人齊整：</strong>梁峻熙(22:42)、王超毅(25:24)、張嘉恒(26:28)、張浩希(27:36)、邱擎君(29:12)、彭博(29:18)</td>
+            <td><span class="badge badge-red">男甲頭號死敵</span></td>
+          </tr>
+          <tr>
+            <td><strong>ATS（香港仔工業）</strong></td>
+            <td class="num"><strong>3</strong> / 2 / 1</td>
+            <td class="num">1 / 2 / 3</td>
+            <td>確定 3 人：何俊昇(25:03)、黃柏淳(25:50)、陰之朗(26:24)（馬邦銳 25:53 未知；乙組 #4 李昊明 25:20 留守 BB）</td>
+            <td><span class="badge badge-amber">實力回落仍強</span></td>
+          </tr>
+          <tr>
+            <td><strong>HKUGA（港大同學會）</strong></td>
+            <td class="num"><strong>4</strong> / 2 / 0</td>
+            <td class="num">2 / <strong>3</strong> / 1</td>
+            <td>甲組偏弱：莫愷睿(28:27)、鍾沐希(29:11)、何嘉臻(29:23)、李軍賢(34:18)<br><span class="sub-en">*但乙組 3 主力 25:35 / 25:41 / 27:31 全數留守 BB！</span></td>
+            <td><span class="badge badge-blue">甲弱乙極強（升班大敵）</span></td>
+          </tr>
+          <tr>
+            <td>CYT / QUALIED / MKES / ASMS</td>
+            <td class="num">各畢業 3–5 人</td>
+            <td class="num">升 BA 僅 0–2 人</td>
+            <td>個別快腳（如符冠 22:21、何浩銘 23:19、李燚 23:29、鄭安杰 25:00），但缺乏 5 人團體厚度</td>
+            <td><span class="badge badge-green">無團體奪冠威脅</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px; color:var(--muted); margin-top:4px;">* 註：本屆總冠軍 <strong>PLKNPL（保良局顏寶鈴書院）</strong>下年度升上 D2，離開 D3A3。</p>
+
+    <h3>二、2026–2027 D2 男子降班名單預警（4 校將分配至 D3 四區）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>D2 男子降班校（總分）</th>
+            <th>26/27 D2 男甲<br>畢業 / 留隊 / 乙升甲</th>
+            <th>空降 D3A3 威脅評估</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>張振興伉儷書院 CGHC</strong> (8分)</td>
+            <td class="num">畢業 <strong>5</strong> / 留 2 / 升 2</td>
+            <td><span class="badge badge-green">虛驚一場</span> 今年男甲強（等效 78 分）但畢業 5 人，明年大換血</td>
+          </tr>
+          <tr class="qm-row">
+            <td><strong>聖類斯中學 SLS</strong> (4分)</td>
+            <td class="num">畢業 4 / 留 <strong>3</strong> / 升 <strong>4</strong></td>
+            <td><span class="badge badge-amber">最需提防</span> 乙組 4 人升甲（含 25:17, 27:37×2），具攪局實力</td>
+          </tr>
+          <tr>
+            <td><strong>聖保羅書院 SPC</strong> (2分)</td>
+            <td class="num">畢業 3 / 留 <strong>3</strong> / 升 <strong>3</strong></td>
+            <td><span class="badge badge-blue">中等威脅</span> 頭兩棒快（24:32 / 25:11），但後段較弱</td>
+          </tr>
+          <tr>
+            <td><strong>香島中學(大坑東) HTMS</strong> (0分)</td>
+            <td class="num">畢業 1 / 留 3 / 升 1</td>
+            <td><span class="badge badge-green">無威脅</span> 三組皆墊底（男甲等效 213 分）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout callout-teal" style="margin-top:8px;">
+      <strong>男子降班預警總結：</strong>D2 降班 4 校中並無 55–70 分級的甲組強權（唯一強的張振興畢業 5 人），無論抽中哪一間，都不會動搖「<strong>QMSS vs NCC 爭奪 D3A3 男甲冠軍</strong>」的大局。
+    </div>
+
+    <h3>三、2027–2028 男甲冠軍直接對決：QMSS vs NCC vs ATS</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>棒次</th>
+            <th>QMSS 慕德（26/27 實測）</th>
+            <th>QMSS 目標（進步 5%）</th>
+            <th>NCC 新民（確定班底）</th>
+            <th>ATS 香港仔工業（確定班底）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="num"><strong>第 1 棒</strong></td><td class="num">成鎮揚 24:17 (BA #6)</td><td class="num"><strong>成鎮揚 23:05</strong> (#2–3)</td><td class="num">梁峻熙 22:42 (BA #2)</td><td class="num">何俊昇 25:03 (BA #7)</td></tr>
+          <tr><td class="num"><strong>第 2 棒</strong></td><td class="num">張學能 25:51 (BA #12)</td><td class="num"><strong>張學能 24:34</strong> (#6–7)</td><td class="num">王超毅 25:24 (BB #5)</td><td class="num">黃柏淳 25:50 (BB #9)</td></tr>
+          <tr><td class="num"><strong>第 3 棒</strong></td><td class="num">孫培毅 26:01 (BB #10)</td><td class="num"><strong>孫培毅 24:43</strong> (#7–8)</td><td class="num">張嘉恒 26:28 (BB #14)</td><td class="num">陰之朗 26:24 (BA #19)</td></tr>
+          <tr class="qm-row"><td class="num"><strong>第 4 棒</strong></td><td class="num">林睿濠 28:07 (BB #26)</td><td class="num"><strong>林睿濠 26:20–26:43</strong> (#18–24)</td><td class="num">張浩希 27:36 (BB #24)</td><td class="num">缺口（約 28:47+）</td></tr>
+          <tr class="qm-row"><td class="num"><strong>第 5 棒</strong></td><td class="num">林瑋聯 28:21 (BB #28)</td><td class="num"><strong>林瑋聯 26:30–26:56</strong> (#20–26)</td><td class="num">邱擎君 29:12 (BB #36)</td><td class="num">缺口（約 31:07+）</td></tr>
+          <tr><td class="num"><strong>前 5 棒平均</strong></td><td class="num"><strong>26:31</strong>（模擬 97 分）</td><td class="num"><strong>25:08</strong>（模擬 <strong>58–68 分</strong>）</td><td class="num"><strong>26:16</strong>（約 75–90 分）</td><td class="num">預計 ~27:20+（約 95+ 分）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout callout-teal">
+      <strong>男甲奪冠勝負手：</strong>本校與 NCC 紙面實力在伯仲之間。NCC 頭兩棒佔優，但我校<strong>第 5 棒（林瑋聯 28:21 vs 邱擎君 29:12）領先 51 秒</strong>！若<strong>林睿濠、林瑋聯</strong>能將前段 Point G 由 13:17 推進至 12:20（把完賽時間拉入 <strong>26:15–26:45</strong>），全隊即可壓進 <strong>60–68 分</strong>，足以正面擊敗 NCC 奪得男甲冠軍並鎖定精英賽資格。
+    </div>
+
+    <!-- Interactive Promotion Simulator -->
+    <div class="sim-box">
+      <div style="font-weight:800; color:var(--navy); font-size:15px; margin-bottom:10px;">互動推算器：2027–2028 D3A3 男子團體升班積分模擬（預估升班線：38–42 分）</div>
+      <div class="sim-controls">
+        <label>男子甲組 (BA) 預計名次
+          <select id="simBA" onchange="updateSim()">
+            <option value="18" selected>第 1 名 — 18 分（奪冠＋精英賽）</option>
+            <option value="14">第 2 名 — 14 分</option>
+            <option value="12">第 3 名 — 12 分</option>
+            <option value="10">第 4 名 — 10 分</option>
+          </select>
+        </label>
+        <label>男子乙組 (BB) 預計名次（補人後）
+          <select id="simBB" onchange="updateSim()">
+            <option value="18">第 1 名 — 18 分</option>
+            <option value="14">第 2 名 — 14 分</option>
+            <option value="12" selected>第 3 名 — 12 分（推薦目標）</option>
+            <option value="10">第 4 名 — 10 分（保底目標）</option>
+            <option value="8">第 5 名 — 8 分</option>
+            <option value="0">人數不足 5 人 — 0 分</option>
+          </select>
+        </label>
+        <label>男子丙組 (BC) 預計名次（補人後）
+          <select id="simBC" onchange="updateSim()">
+            <option value="18">第 1 名 — 18 分</option>
+            <option value="14">第 2 名 — 14 分</option>
+            <option value="12" selected>第 3 名 — 12 分（推薦目標）</option>
+            <option value="10">第 4 名 — 10 分（保底目標）</option>
+            <option value="8">第 5 名 — 8 分</option>
+            <option value="0">人數不足 5 人 — 0 分</option>
+          </select>
+        </label>
+      </div>
+      <div class="sim-result">
+        <div>
+          <div style="font-size:12px; color:var(--muted);">模擬男團總分</div>
+          <div class="sim-score" id="simTotal">42 分</div>
+        </div>
+        <div id="simVerdict" style="font-size:14px; font-weight:600; color:#166534;">
+          極高機率奪得 D3A3 男子團體總冠軍並升上 D2！
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SECTION 10: JING YING SIMULATION -->
+  <section class="section" id="sec10">
+    <div class="section-header">
+      <h2><span class="sec-num">06</span> 全港學界精英越野賽（Jing Ying）6 人混編戰力預演</h2>
+      <span class="section-sub">以本校 27/28 最強 6 人公開組混編（BA＋BB），代入港九 12 強精英校（D1 前6＋D2 前2＋D3 四區冠軍）6.0 km 實戰數據模擬</span>
+    </div>
+
+    <div class="callout callout-blue">
+      <strong>精英賽賽制亮點：</strong>全港共邀 24 校（港九 12 校＋新界 12 校），採<strong>公開組 6.0 km 混編制</strong>（每校可報最多 8 正選＋2 後備，<strong>計最佳 6 名完賽者名次總和</strong>）。本校可派出 <strong>甲組主力＋乙組雙核（梁鎧駿、李卓謙）</strong>組成跨組最強陣容！
+    </div>
+
+    <h3>一、慕德 27/28 精英賽 8 人混編名單與 6 棒計分模擬（港九 12 校／72 名精英跑手）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>混編棒次</th>
+            <th>跑手（組別）</th>
+            <th>保守基準時間（港九72人名次）</th>
+            <th>達標情境時間（港九72人名次）</th>
+            <th>精英賽角色定位</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="num"><strong>第 1 棒</strong></td><td><strong>成鎮揚</strong>（男甲 BA）</td><td class="num">24:17（#48/72）</td><td class="num"><strong>23:05（#32/72）</strong></td><td>領跑核心，衝擊港九前半段</td></tr>
+          <tr><td class="num"><strong>第 2 棒</strong></td><td><strong>梁鎧駿</strong>（男乙 BB）</td><td class="num">24:05（#45/72）</td><td class="num"><strong>23:46（#44/72）</strong></td><td>越級挑戰 D1 強手，汲取大賽經驗</td></tr>
+          <tr><td class="num"><strong>第 3 棒</strong></td><td><strong>張學能</strong>（男甲 BA）</td><td class="num">25:51（#61/72）</td><td class="num"><strong>24:34（#51/72）</strong></td><td>中堅主力，緊咬 D2／D3 冠軍隊</td></tr>
+          <tr><td class="num"><strong>第 4 棒</strong></td><td><strong>孫培毅</strong>（男甲 BA）</td><td class="num">26:01（#63/72）</td><td class="num"><strong>24:43（#54/72）</strong></td><td>與張學能組成中段雙核</td></tr>
+          <tr><td class="num"><strong>第 5 棒</strong></td><td><strong>李卓謙</strong>（男乙 BB）</td><td class="num">26:48（#67/72）</td><td class="num"><strong>26:01（#64/72）</strong></td><td>乙組生力軍，穩住第 5 計分棒</td></tr>
+          <tr><td class="num"><strong>第 6 棒</strong></td><td><strong>林睿濠</strong>（男甲 BA）</td><td class="num">28:07（#71/72）</td><td class="num"><strong>26:43（#68/72）</strong></td><td>守尾門計分棒（林瑋聯作第 7 棒同場保底）</td></tr>
+          <tr class="qm-row">
+            <td colspan="2"><strong>前 6 棒平均時間 ＆ 港九 12 校模擬總分</strong></td>
+            <td class="num"><strong>25:52</strong>｜355 分（第 12 名）</td>
+            <td class="num"><strong>24:49</strong>｜<strong>313 分（第 10 名）</strong></td>
+            <td><strong>達標情境反超 CCHK、SPCC，前6均速快過 D3A1 冠軍！</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>二、港九 12 強精英校模擬排名對照（達標情境）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>港九排名</th>
+            <th>組別</th>
+            <th>學校</th>
+            <th>前 6 棒平均 (6 km)</th>
+            <th>模擬團體分</th>
+            <th>梯隊層級</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">1 – 6</td><td class="num">D1</td><td>拔萃男書院 (DBS)、長天 (CSWCSS)、西島 (WIS)、余振強 (YCKMC)、英華 (YWC)、喇沙 (LSC)</td><td class="num">21:15 – 23:15</td><td class="num">59 – 210</td><td><span class="badge badge-red">D1 頂尖集團</span></td></tr>
+          <tr><td class="num">7 – 8</td><td class="num">D2</td><td>基督教崇真 (TTCA)、廠商會 (CMASS)</td><td class="num">24:07</td><td class="num">254 – 272</td><td><span class="badge badge-amber">D2 雙雄</span></td></tr>
+          <tr><td class="num">9</td><td class="num">D3A1</td><td>五邑司徒浩 (SHSS)</td><td class="num">24:56</td><td class="num">279</td><td><span class="badge badge-blue">D3 前列</span></td></tr>
+          <tr class="medal-row"><td class="num"><strong>10</strong></td><td class="num"><strong>D3A3</strong></td><td><strong>港澳信義會慕德中學 (QMSS，達標情境)</strong></td><td class="num"><strong>24:49</strong></td><td class="num"><strong>313</strong></td><td><span class="badge badge-green">力壓兩區 D3 冠軍！</span></td></tr>
+          <tr><td class="num">11 – 12</td><td class="num">D3A2/A4</td><td>文理香港 (CCHK)、聖保羅男女 (SPCC)</td><td class="num">25:09 – 25:34</td><td class="num">336 – 362</td><td><span class="badge badge-blue">D3 冠軍基準</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px; color:var(--muted); margin-top:6px;">* 連同新界 12 強計算（全港 24 隊），本校達標情境有力衝擊<strong>全港精英賽第 16–18 名</strong>，且能讓梁鎧駿、李卓謙提早適應 D1/D2 級別的高強度 6 km 節奏。</p>
+  </section>
+
+
+  </div><!-- /tab-boys -->
+
+  <!-- ==================== TAB 3: 2027-2028 女子部署 ==================== -->
+  <div id="tab-girls" class="tab-pane">
+
+  <!-- SECTION 6: GIRLS A GRADE -->
+  <section class="section" id="sec6">
+    <div class="section-header">
+      <h2><span class="sec-num">07</span> 女子甲組（GA，4.2 km）2027–2028 衝擊前四專項分析</h2>
+      <span class="section-sub">目標：D3A3 女甲前四（奪團體獎盃＋10 分以上）｜主力黎鎧滺具備 Sub-20 實力</span>
+    </div>
+
+    <div class="callout callout-teal">
+      <strong>利好形勢與實力還原：</strong>本屆女甲亞軍兼女子總冠軍 <strong>SSGC（聖士提反女子中學，74 分）</strong>下年度將升上 D2 離開 D3A3。本校女甲 6 人今年雖排第 7（153 分），但全隊差距僅 2 分 20 秒、隊形極度緊密；加上頭棒主力<strong>黎鎧滺</strong>今年因中段<strong>橫隔膜抽痛（Side Stitch）</strong>僅跑出 <code>21:12.17</code>（#22），在恢復其 <strong>20 分鐘內（Sub-20）</strong> 實戰水平後，衝擊前四大有可為！
+    </div>
+
+    <h3>一、2027–2028 慕德女甲（扣除升班之 SSGC 後）團體分模擬</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>模擬情境（扣除升上 D2 的 SSGC）</th>
+            <th>黎鎧滺（第 1 棒）</th>
+            <th>楊安茹（第 2 棒）</th>
+            <th>王欣恩（第 3 棒）</th>
+            <th>譚可馨（第 4 棒）</th>
+            <th>袁穎蕎（第 5 棒）</th>
+            <th>模擬團體分</th>
+            <th>預計 D3A3 定位</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>情境 A：今年原時間</strong></td>
+            <td class="num">21:12 (#17)</td>
+            <td class="num">21:29 (#21)</td>
+            <td class="num">22:08 (#24)</td>
+            <td class="num">22:50 (#32)</td>
+            <td class="num">22:57 (#34)</td>
+            <td class="num"><strong>128 分</strong></td>
+            <td>第 5–6 名</td>
+          </tr>
+          <tr>
+            <td><strong>情境 B：黎鎧滺跑回 19:45</strong><br><span class="sub-en">其餘 4 人維持原速</span></td>
+            <td class="num"><strong>19:45 (#11)</strong></td>
+            <td class="num">21:29 (#21)</td>
+            <td class="num">22:08 (#24)</td>
+            <td class="num">22:50 (#32)</td>
+            <td class="num">22:57 (#34)</td>
+            <td class="num"><strong>122 分</strong></td>
+            <td>逼近前四線（~110 分）</td>
+          </tr>
+          <tr class="qm-row">
+            <td><strong>情境 C：黎 19:45 ＋ 隊友進步 3%</strong><br><span class="sub-en">其餘 4 人各快約 40 秒</span></td>
+            <td class="num"><strong>19:45 (#11)</strong></td>
+            <td class="num"><strong>20:51 (#17)</strong></td>
+            <td class="num"><strong>21:28 (#22)</strong></td>
+            <td class="num"><strong>22:09 (#25)</strong></td>
+            <td class="num"><strong>22:16 (#27)</strong></td>
+            <td class="num"><strong>102 分</strong></td>
+            <td><span class="badge badge-green">穩奪女甲前四！</span></td>
+          </tr>
+          <tr class="medal-row">
+            <td><strong>情境 D：黎 19:30 ＋ 隊友進步 5%</strong><br><span class="sub-en">其餘 4 人各快約 65 秒</span></td>
+            <td class="num"><strong>19:30 (#10 獎牌)</strong></td>
+            <td class="num"><strong>20:25 (#17)</strong></td>
+            <td class="num"><strong>21:02 (#18)</strong></td>
+            <td class="num"><strong>21:42 (#25)</strong></td>
+            <td class="num"><strong>21:49 (#26)</strong></td>
+            <td class="num"><strong>96 分</strong></td>
+            <td><span class="badge badge-green">穩奪前四、衝擊三甲！</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>二、D3A3 女甲主要對手跨年陣容球探（25/26 → 26/27）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>對手學校（26/27 女甲名次/分）</th>
+            <th>26/27 GA<br>畢業 / 留隊 / 未知</th>
+            <th>26/27 GB<br>升GA / 留GB / 未知</th>
+            <th>27/28 確定女甲核心班底（26/27 4.2 km 時間）</th>
+            <th>對本校爭前四影響</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>SKSS 宣基</strong>（#6｜114 分）</td>
+            <td class="num">3 / 1 / 2</td>
+            <td class="num"><strong>5</strong> / 0 / 1</td>
+            <td><strong>6 人強陣：</strong>吳晞彤(18:00)、陳詩芸(18:23)、曾天頴(18:44)、李玥彤(21:02)、陳穎(22:43)、黎綽婷(26:05)</td>
+            <td><span class="badge badge-red">下屆奪冠大熱</span></td>
+          </tr>
+          <tr>
+            <td><strong>SWC 胡兆熾</strong>（#1｜59 分）</td>
+            <td class="num">3 / <strong>3</strong> / 0</td>
+            <td class="num">1 / 4 / 1</td>
+            <td>4 人核心：文潔妍(19:01)、原逸誼(19:28)、方雅賢(19:45)、廖曉彤(24:32)</td>
+            <td><span class="badge badge-amber">穩居前二</span></td>
+          </tr>
+          <tr class="qm-row">
+            <td><strong>KSSS 潔心林炳炎</strong>（#4｜110 分）</td>
+            <td class="num">2 / 2 / 2</td>
+            <td class="num"><strong>3</strong> / 3 / 0</td>
+            <td>5 人班底：陳恩宜(19:12)、蔡明晏(19:51)、李紫盈(21:01)、郭蒨瑩(22:29)、阮諾然(23:00)</td>
+            <td><span class="badge badge-blue">爭前四直接對手（五五開）</span></td>
+          </tr>
+          <tr>
+            <td><strong>KTLS 九龍真光</strong>（#5｜113 分）</td>
+            <td class="num" colspan="2">25/26 屬 D2（降班），名單跨區待觀察</td>
+            <td>本屆女乙 41 分奪冠，女甲及女乙底蘊仍深厚</td>
+            <td><span class="badge badge-amber">前四主要競爭者</span></td>
+          </tr>
+          <tr>
+            <td><strong>VSA 滬江維多利亞</strong>（#3｜102 分）</td>
+            <td class="num">2 / 0 / 4</td>
+            <td class="num"><strong>0</strong>（無派女乙）</td>
+            <td>無女乙梯隊補充，明年女甲深度顯著下降</td>
+            <td><span class="badge badge-green">本校超車目標！</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>三、2026–2027 D2 女子降班名單預警（4 校將分配至 D3 四區）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>D2 女子降班校（總分）</th>
+            <th>26/27 D2 女甲<br>畢業 / 留隊 / 乙升甲</th>
+            <th>對本校女甲爭前四影響</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="qm-row">
+            <td><strong>香島中學(大坑東) HTMS</strong> (2分)</td>
+            <td class="num">畢業 <strong>0</strong> / 留 <strong>3</strong> / 升 <strong>2</strong></td>
+            <td><span class="badge badge-red">女甲最大黑馬</span> 留 3 人（20:22–21:29）＋乙升 2 快腳（18:53 / 19:34）</td>
+          </tr>
+          <tr>
+            <td><strong>匯基書院(東九龍) UCC-KE</strong> (1分)</td>
+            <td class="num">畢業 <strong>3</strong> / 留 1 / 升 <strong>0</strong></td>
+            <td><span class="badge badge-green">威脅大降</span> 畢業 3 主力且無女乙接班</td>
+          </tr>
+          <tr>
+            <td><strong>弘立書院 ISFA</strong> (0分)</td>
+            <td class="num">無女甲 / 升 3</td>
+            <td><span class="badge badge-green">威脅有限</span> 升甲 3 人為 21:13 / 23:19 / 23:22</td>
+          </tr>
+          <tr>
+            <td><strong>培僑中學 PKMS</strong> (0分)</td>
+            <td class="num">畢業 <strong>4</strong> / 留 0 / 升 3</td>
+            <td><span class="badge badge-blue">雙星無後援</span> 乙升 2 名 18:10 級快腳，但第 3 棒跌至 25:18</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout callout-amber" style="margin-top:8px;">
+      <strong>女子降班預警總結：</strong>若<strong>香島(大坑東)</strong>抽入 D3A3，將令女甲前四競爭加劇，更突顯本校女甲壓進 <strong>≤ 100 分</strong> 的重要性；其餘 3 校對女甲前四威脅較低。
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h4>主力黎鎧滺：預防橫隔膜抽痛（Side Stitch）＆ Sub-20 策略</h4>
+        <ul>
+          <li><strong>賽前飲食時間窗</strong>：起跑前 <strong>2.5–3 小時</strong>完成正餐，嚴禁賽前 2 小時內攝取高糖飲料、奶類或高纖／高脂食物；最後 60 分鐘僅少量啜飲清水。</li>
+          <li><strong>呼吸節律與核心訓練</strong>：針對大棠落斜與急加速震動，平日練習 <strong>3:2 或 2:2 腹式深呼吸節律</strong>（避免淺快胸式呼吸），每週 3 次核心抗旋轉訓練（Plank／Dead Bug／Side Plank）。</li>
+          <li><strong>臨場急救預案</strong>：一旦出現抽痛，立刻減慢步頻 5–10 秒、刻意深吐氣並配合「非抽痛側腳著地時用力呼氣」，同時手指微壓肋骨下緣，通常 30 秒內可緩解。</li>
+          <li><strong>Sub-20 配速藍圖</strong>：前段 Point D 控制在 <code>9:45–9:50</code>，後段保持 <code>9:45–9:55</code>，即可穩跑 <strong><code>19:30–19:45</code></strong> 並衝擊 D3A3 個人前十獎牌！</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>女甲其餘 5 棒集體提速方案（每人快 40–60 秒）</h4>
+        <ul>
+          <li><strong>善用「負分段潛力」</strong>：<strong>袁穎蕎（後/前比 0.947）</strong>與<strong>鄭得生（0.963）</strong>今年後程比前段快，證明前段過於保守！明年 Point D 由 11:43–11:56 推進至 <strong>10:50–11:00</strong>，即可直接進步逾 1 分鐘。</li>
+          <li><strong>第 2–4 棒緊密領跑（Pack Running）</strong>：<strong>楊安茹（21:29）、王欣恩（22:08）、譚可馨（22:50）</strong>以「3 人小集團」作 400m/800m 間歇跑訓練，目標全數拉進 <strong>20:45–22:00</strong>。</li>
+          <li><strong>團體分目標</strong>：只要將全隊團體分由 153 分壓進 <strong>100–105 分</strong>，即可反超 VSA 並力拼 KSSS／KTLS，達成<strong>女甲前四（10 分＋團體獎盃）</strong>！</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  </div><!-- /tab-girls -->
+
+  <!-- ==================== TAB 4: 選拔標準 ＆ 訓練計劃 ==================== -->
+  <div id="tab-plan" class="tab-pane">
+
+  <!-- SECTION 7 -->
+  <section class="section" id="sec7">
+    <div class="section-header">
+      <h2><span class="sec-num">08</span> 招募新血速度達標「一頁式選拔表」</h2>
+      <span class="section-sub">團體賽必須至少 5 人完賽計分；目標每組湊足 6 人</span>
+    </div>
+
+    <div class="callout callout-red">
+      <strong>目前最大紅燈（人數缺口）：</strong>男子乙組現僅 3 人（梁鎧駿、李卓謙、施諾衡），欠 <strong>2–3 人</strong>；男子丙組現僅 4 人（林恩樂、余恬孜、郭銘津、黎俊宏），欠 <strong>1–2 名中一新生</strong>；男子甲組欠 <strong>1 名後備</strong>。若乙組或丙組無法湊足 5 人，該組得 0 分將直接令升班破功。
+    </div>
+
+    <h3>一、男子乙組（BB，6.0 km）— 招募第 4、5 棒新血最低速度標準</h3>
+    <p style="font-size:13.5px; color:#475569; margin:0 0 8px;">基準：梁鎧駿（#2）＋李卓謙（#12–16）＋施諾衡（改善後 #38）合計約 <strong>52–56 分</strong>。</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>乙組目標名次</th>
+            <th>安全團體分</th>
+            <th>2 名新血每人平均名次</th>
+            <th>大棠 6.0 km 目標時間</th>
+            <th>大棠平均配速</th>
+            <th>校內平路選拔參考</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>穩奪殿軍</strong>（第 4，10 分）</td><td class="num">≤ 135 分</td><td class="num">第 40–42 名</td><td class="num"><strong>≤ 29:40</strong></td><td class="num">4:57/km</td><td class="num">3000m ≤ 13:15 ／ 5000m ≤ 22:30</td></tr>
+          <tr class="medal-row"><td><strong>穩奪季軍</strong>（第 3，12 分）★推薦</td><td class="num">≤ 100 分</td><td class="num">第 22–24 名</td><td class="num"><strong>≤ 27:45</strong></td><td class="num">4:37/km</td><td class="num">3000m ≤ 12:15 ／ 5000m ≤ 20:50</td></tr>
+          <tr><td><strong>穩奪亞軍</strong>（第 2，14 分）</td><td class="num">≤ 85 分</td><td class="num">第 15–17 名</td><td class="num"><strong>≤ 26:55</strong></td><td class="num">4:29/km</td><td class="num">3000m ≤ 11:50 ／ 5000m ≤ 20:10</td></tr>
+          <tr><td><strong>穩奪冠軍</strong>（第 1，18 分）</td><td class="num">≤ 72 分</td><td class="num">前 10–11 名</td><td class="num"><strong>≤ 26:05</strong></td><td class="num">4:21/km</td><td class="num">3000m ≤ 11:25 ／ 5000m ≤ 19:30</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>二、男子丙組（BC，4.2 km）— 招募 2 名中一新血最低速度標準</h3>
+    <p style="font-size:13.5px; color:#475569; margin:0 0 8px;">基準：林恩樂（#14）＋余恬孜（#18）＋郭銘津（#40）合計約 <strong>72 分</strong>（2 名新血取代原第 4 棒黎俊宏）。</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>丙組目標名次</th>
+            <th>安全團體分</th>
+            <th>2 名中一新血平均名次</th>
+            <th>大棠 4.2 km 目標時間</th>
+            <th>大棠平均配速</th>
+            <th>校內平路選拔參考</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>穩奪殿軍</strong>（第 4，10 分）</td><td class="num">≤ 145 分</td><td class="num">第 36 名</td><td class="num"><strong>≤ 19:05</strong></td><td class="num">4:33/km</td><td class="num">1500m ≤ 6:05 ／ 3000m ≤ 12:45</td></tr>
+          <tr class="medal-row"><td><strong>穩奪季軍</strong>（第 3，12 分）★推薦</td><td class="num">≤ 120 分</td><td class="num">第 24 名</td><td class="num"><strong>≤ 17:50</strong></td><td class="num">4:15/km</td><td class="num">1500m ≤ 5:40 ／ 3000m ≤ 11:55</td></tr>
+          <tr><td><strong>穩奪亞軍</strong>（第 2，14 分）</td><td class="num">≤ 105 分</td><td class="num">第 16–17 名</td><td class="num"><strong>≤ 17:25</strong></td><td class="num">4:09/km</td><td class="num">1500m ≤ 5:30 ／ 3000m ≤ 11:35</td></tr>
+          <tr><td><strong>穩奪冠軍</strong>（第 1，18 分）</td><td class="num">≤ 75 分</td><td class="num">雙雙前 5 名（且郭進 #30）</td><td class="num"><strong>≤ 15:45</strong></td><td class="num">3:45/km</td><td class="num">1500m ≤ 4:55 ／ 3000m ≤ 10:30</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout callout-blue">
+      <strong>男甲第 6 棒（後備）安全線：</strong>大棠 6.0 km <strong><code>≤ 28:45</code></strong>（平路 3000m <code>≤ 12:45</code>），確保萬一 5 名主力任何一人傷病缺陣，全隊團體分仍能守住 ≤ 90 分的爭冠區間。
+    </div>
+  </section>
+
+  <!-- SECTION 8 -->
+  <section class="section" id="sec8">
+    <div class="section-header">
+      <h2><span class="sec-num">09</span> 個人化訓練處方與 2027 年度備戰時間軸</h2>
+      <span class="section-sub">針對實戰數據痛點設計，將進步轉化為實質團體分</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h4>男甲主力訓練處方（目標：≤ 65 分奪冠）</h4>
+        <ul>
+          <li><strong>成鎮揚（24:17 → 目標 23:10）</strong>：維持高配速穩定度，針對 4–6 km 節奏跑（Tempo）及長斜衝刺，衝擊 D3A3 個人前三。</li>
+          <li><strong>張學能（25:51 → 目標 24:30）</strong>：<strong>首要修正「前快後崩」（後/前比 1.361 → 1.23）</strong>。訓練前 2.5 km 刻意壓速 10 秒/km，專練後程抗疲勞，可輕鬆搶回前 8。</li>
+          <li><strong>孫培毅（26:01 → 目標 24:45）</strong>：配速極佳（1.235），只需提升最大攝氧量（VO2max 間歇跑），穩居甲組前 10。</li>
+          <li><strong>林睿濠（28:07）、林瑋聯（28:21）→ 雙雙目標 26:20–26:45</strong>：<strong>全隊最大得分金礦！</strong>兩人後程比值僅 1.11–1.13，證明前半程過於保守。明年大棠目標將 Point G 由 13:17 推進至 <strong>12:15–12:25</strong>，兩人合共可省 15–20 分。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h4>男乙、男丙及女隊重點行動</h4>
+        <ul>
+          <li><strong>梁鎧駿、李卓謙（4.2 km → 6.0 km 過渡）</strong>：暑期起每週安排 1 次 <strong>8–10 km 有氧長課＋長斜跑（Hill Repeats）</strong>，避免落入 D3A3 平均 <code>×1.77</code> 掉速陷阱，鎖定 <code>×1.58–1.60</code> 區間。</li>
+          <li><strong>施諾衡（30:43 → 目標 29:00）</strong>：前段已具 28 分水平，集中強化 4–6 km 乳酸門檻跑與核心肌力，防止後段崩速。</li>
+          <li><strong>丙組舊生（林恩樂、余恬孜、郭銘津、黎俊宏）</strong>：林、余衝擊 16:45–17:15；黎俊宏嚴格修正起跑過急問題（後/前比 1.358 → 1.05）。</li>
+          <li><strong>女子隊雙線目標</strong>：<strong>女甲衝擊前四</strong>（黎鎧滺 Sub-20 防橫隔膜抽痛專項＋其餘 5 棒集體提速 40–60 秒至 20:45–22:00）；新學年同步招募女乙及女丙各 5–6 人，女子團體總成績可望由第 10 躍升至前 6。</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>2027 年度備戰里程碑</h3>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-phase">Phase 1｜2027 年 1–4 月</div>
+        <div class="tl-title">有氧築底 ＆ 校內挖角</div>
+        <ul>
+          <li>從校內足球／籃球／田徑隊物色 3–4 名中二／三學生補充男乙（目標 3000m ≤ 13:00）。</li>
+          <li>梁鎧駿、李卓謙開始拉長週末有氧跑至 8 km。</li>
+          <li>確定男甲第 6 棒後備人選。</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-phase">Phase 2｜2027 年 5–8 月</div>
+        <div class="tl-title">暑期上斜專項 ＆ 配速矯正</div>
+        <ul>
+          <li>每週 1 次斜坡訓練，模擬大棠 Point C→G 長上斜。</li>
+          <li>張學能、施諾衡、黎俊宏進行「負分段配速跑」訓練。</li>
+          <li>林睿濠、林瑋聯進行 4:25/km 門檻跑，突破前段速度瓶頸。</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-phase">Phase 3｜2027 年 9–10 月</div>
+        <div class="tl-title">中一新血選拔 ＆ 大棠試路</div>
+        <ul>
+          <li>9 月初舉行中一 1500m 測試，招募至少 2 名達標男丙新血（≤ 5:45）及女乙／女丙隊員。</li>
+          <li>10 月安排全隊赴大棠實地試路及計時（驗收 Point G / D 分段目標）。</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="tl-phase">Phase 4｜2027 年 11 月</div>
+        <div class="tl-title">D3A3 決戰 ＆ 精英賽部署</div>
+        <ul>
+          <li>男甲全員緊咬 NCC（特別盯緊第 4、5 棒），鎖定男甲冠軍＋精英賽門票。</li>
+          <li>男乙、男丙穩守前 3–4 名，合取 38–44 分奪男團升班。</li>
+          <li>準備精英賽 8 人混編名單（男甲 5 人＋梁鎧駿、李卓謙＋後備）。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: DENSITY ROI -->
+  <section class="section" id="sec9">
+    <div class="section-header">
+      <h2><span class="sec-num">10</span> 進階情報：D3A3 黃金超車區間（搶分性價比 ROI）</h2>
+      <span class="section-sub">找出每快 30–60 秒可省最多團體分的「高回報棒次」，精準分配訓練資源</span>
+    </div>
+
+    <div class="callout callout-blue">
+      <strong>教練資源分配原則：</strong>越野賽人群高度集中在中游。頭棒快 30 秒往往只省 1–2 分，但處於「黃金超車區間」的隊員快 30–60 秒可一口氣超車 <strong>6–18 人</strong>！把訓練重心放在這些高密度區間的隊員，對團體分的回報率是頭棒的 <strong>3–5 倍</strong>。
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>組別</th>
+            <th>D3A3 黃金超車區間（最密集人群）</th>
+            <th>高回報目標隊員（現況時間）</th>
+            <th>快 30 秒可省</th>
+            <th>快 60 秒可省</th>
+            <th>戰術意義</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>男子甲組 (27/28 陣容)</strong></td>
+            <td><code>25:00–26:59</code>（17人）<br><code>28:00–29:59</code>（<strong>26人</strong>）</td>
+            <td><strong>孫培毅</strong> (26:01)<br><strong>林瑋聯</strong> (28:21)／<strong>林睿濠</strong> (28:07)</td>
+            <td class="num"><strong>省 6 分</strong><br>省 5 分／1 分</td>
+            <td class="num"><strong>省 8 分</strong><br>快 90 秒省 <strong>10 分／6 分</strong></td>
+            <td>孫培毅衝進 25:30 與林氏雙將跳出 28 分集團，合共可狂省 <strong>20+ 分</strong>！</td>
+          </tr>
+          <tr>
+            <td><strong>男子丙組 (27/28 舊生)</strong></td>
+            <td><code>17:00–18:59</code>（<strong>23人</strong>）<br><code>22:00–23:59</code>（<strong>28人</strong>）</td>
+            <td><strong>林恩樂</strong> (17:49)／<strong>余恬孜</strong> (18:09)<br><strong>黎俊宏</strong> (22:55)</td>
+            <td class="num"><strong>省 8 分／7 分</strong><br><strong>省 9 分</strong></td>
+            <td class="num"><strong>省 11 分／14 分</strong><br><strong>省 18 分</strong></td>
+            <td>3 人各快 1 分鐘合共省下 <strong>43 分</strong>，直接把丙組推上三甲！</td>
+          </tr>
+          <tr class="qm-row">
+            <td><strong>女子甲組 (衝前四)</strong></td>
+            <td><code>21:00–22:59</code>（<strong>20人，佔全場 1/3！</strong>）</td>
+            <td><strong>袁穎蕎</strong> (22:57)／<strong>譚可馨</strong> (22:50)<br><strong>楊安茹</strong> (21:29)／<strong>王欣恩</strong> (22:08)</td>
+            <td class="num"><strong>省 6 分／6 分</strong><br>省 5 分／0 分</td>
+            <td class="num"><strong>省 10 分／8 分</strong><br><strong>省 8 分／7 分</strong></td>
+            <td>本校女甲 5 人全卡在最密集區，集體跳出 22 分區間即現團體分斷崖下跌！</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  </div><!-- /tab-plan -->
+
+</main>
+
+<footer>
+  港澳信義會慕德中學（QMSS）越野隊數據分析報告｜基於 2025–2026 及 2026–2027 HKSSF 官方成績冊編製
+</footer>
+
+<script>
+  let showAllMode = false;
+
+  function switchTab(tabId, btn) {
+    showAllMode = false;
+    document.getElementById('toggleAllBtn').textContent = '全部展開';
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    document.querySelectorAll('.tab-pane').forEach(p => {
+      if (p.id === tabId) {
+        p.classList.add('active');
+      } else {
+        p.classList.remove('active');
+      }
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function toggleShowAll() {
+    showAllMode = !showAllMode;
+    const btn = document.getElementById('toggleAllBtn');
+    if (showAllMode) {
+      btn.textContent = '返回分頁';
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-pane').forEach(p => p.classList.add('active'));
+    } else {
+      const firstBtn = document.querySelector('.tab-btn');
+      switchTab('tab-review', firstBtn);
+    }
+  }
+
+  let qmSortCol = -1;
+  let qmSortAsc = true;
+
+  function sortQmTable(colIdx, th) {
+    const table = document.getElementById('qmTable');
+    const tbody = table.querySelector('tbody');
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    const type = th.dataset.type || 'num';
+
+    if (qmSortCol === colIdx) {
+      qmSortAsc = !qmSortAsc;
+    } else {
+      qmSortCol = colIdx;
+      qmSortAsc = true;
+    }
+
+    table.querySelectorAll('th.sortable').forEach(h => {
+      h.classList.remove('sort-asc', 'sort-desc');
+      const ic = h.querySelector('.sort-icon');
+      if (ic) ic.textContent = '↕';
+    });
+    th.classList.add(qmSortAsc ? 'sort-asc' : 'sort-desc');
+    const activeIc = th.querySelector('.sort-icon');
+    if (activeIc) activeIc.textContent = qmSortAsc ? '▲' : '▼';
+
+    rows.sort((a, b) => {
+      const va = a.children[colIdx].dataset.val || '';
+      const vb = b.children[colIdx].dataset.val || '';
+      let cmp = 0;
+      if (type === 'num') {
+        cmp = parseFloat(va) - parseFloat(vb);
+      } else {
+        cmp = va.localeCompare(vb, 'zh-Hant');
+      }
+      return qmSortAsc ? cmp : -cmp;
+    });
+
+    rows.forEach(r => tbody.appendChild(r));
+  }
+
+  function filterGrade(code, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('#qmTable tbody tr').forEach(tr => {
+      if (code === 'ALL' || tr.dataset.grade === code) {
+        tr.style.display = '';
+      } else {
+        tr.style.display = 'none';
+      }
+    });
+  }
+
+  function updateSim() {
+    const ba = parseInt(document.getElementById('simBA').value, 10);
+    const bb = parseInt(document.getElementById('simBB').value, 10);
+    const bc = parseInt(document.getElementById('simBC').value, 10);
+    const total = ba + bb + bc;
+    document.getElementById('simTotal').textContent = total + ' 分';
+    const v = document.getElementById('simVerdict');
+    let msg = '';
+    let color = '#166534';
+    if (bb === 0 || bc === 0) {
+      msg = '警告：有組別因人數不足得 0 分，極難達成男團升班目標（必須補齊至少 5 人）！';
+      color = '#b91c1c';
+    } else if (total >= 40) {
+      msg = '極高機率奪得 D3A3 男子團體總冠軍並升上 D2！' + (ba === 18 ? '（同時鎖定男甲冠軍＋精英賽資格）' : '');
+      color = '#166534';
+    } else if (total >= 36) {
+      msg = '處於升班爭冠區間（36–39 分），將與 HKUGA、NCC 激烈決戰，每一組多搶 1 名即成關鍵！';
+      color = '#b45309';
+    } else {
+      msg = '總分偏低（< 36 分），爭奪 D3A3 亞／季軍機會較高，距離升班仍有差距。';
+      color = '#b91c1c';
+    }
+    v.textContent = msg;
+    v.style.color = color;
+  }
+</script>
+</body>
+</html>

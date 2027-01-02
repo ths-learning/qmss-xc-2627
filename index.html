@@ -475,6 +475,237 @@
     .section { box-shadow: none; break-inside: avoid; border: 1px solid #cbd5e1; }
     .hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }
+
+  /* === Schedule Tab (1月賽事時間表) === */
+  .sched-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+  }
+  .sched-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .sched-pill {
+    border: 1.5px solid #cbd5e1;
+    background: #fff;
+    color: var(--navy);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .sched-pill:hover { background: #e2e8f0; }
+  .sched-pill.active {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+  .sched-pill.hkssf-pill.active {
+    background: #b45309;
+    border-color: #b45309;
+  }
+  .sched-pill.school-pill.active {
+    background: var(--teal);
+    border-color: var(--teal);
+  }
+  .sched-search {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-family: inherit;
+    font-size: 13.5px;
+    min-width: 190px;
+    color: var(--text);
+  }
+  .sched-search:focus {
+    outline: none;
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(13,122,111,0.12);
+  }
+  .view-switch {
+    display: inline-flex;
+    background: #e2e8f0;
+    padding: 3px;
+    border-radius: 10px;
+    gap: 3px;
+  }
+  .view-btn {
+    border: none;
+    background: transparent;
+    color: #475569;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .view-btn.active {
+    background: #fff;
+    color: var(--navy);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  }
+  .day-block {
+    margin-bottom: 22px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .day-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 18px;
+    color: #fff;
+    font-weight: 700;
+  }
+  .day-banner.hkssf {
+    background: linear-gradient(90deg, #92400e 0%, #b45309 65%, #d97706 100%);
+  }
+  .day-banner.school {
+    background: linear-gradient(90deg, #0f2942 0%, #164e63 65%, #0d7a6f 100%);
+  }
+  .day-banner-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15.5px;
+  }
+  .day-banner-meta {
+    font-size: 12.5px;
+    font-weight: 500;
+    opacity: 0.92;
+  }
+  .badge-type {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .badge-hkssf {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fcd34d;
+  }
+  .badge-school {
+    background: #e6f5f3;
+    color: #0d7a6f;
+    border: 1px solid #99f6e4;
+  }
+  .badge-dual {
+    background: #fee2e2;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+  }
+  .badge-rnd {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-size: 11.5px;
+    font-weight: 600;
+    background: #f1f5f9;
+    color: #334155;
+    margin-left: 4px;
+  }
+  .badge-rnd.final {
+    background: #dbeafe;
+    color: #1e40af;
+  }
+  .ath-chip {
+    display: inline-block;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 2px 8px;
+    margin: 2px 4px 2px 0;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+  .ath-chip.dual {
+    border-color: #f59e0b;
+    background: #fffbeb;
+  }
+  .ath-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    gap: 14px;
+  }
+  .ath-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    background: #fff;
+    border-top: 4px solid var(--teal);
+  }
+  .ath-card.dual {
+    border-top-color: #d97706;
+    background: #fffdf7;
+  }
+  .ath-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #edf2f7;
+  }
+  .ath-card-name {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--navy);
+  }
+  .ath-card-sub {
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .ath-ev-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .ath-ev-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 5px 0;
+    border-bottom: 1px dashed #e2e8f0;
+    font-size: 13px;
+  }
+  .ath-ev-list li:last-child { border-bottom: none; }
+  .ev-dt {
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: #334155;
+    white-space: nowrap;
+    min-width: 86px;
+  }
+  .sched-empty {
+    text-align: center;
+    padding: 32px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
 </style>
 </head>
 <body>
@@ -489,7 +720,8 @@
 
 <nav class="topnav">
   <div class="topnav-inner">
-    <button class="tab-btn active" onclick="switchTab('tab-review', this)">2026–2027 賽事檢討</button>
+    <button class="tab-btn active" onclick="switchTab('tab-schedule', this)">📅 1月賽事時間表</button>
+    <button class="tab-btn" onclick="switchTab('tab-review', this)">2026–2027 賽事檢討</button>
     <button class="tab-btn" onclick="switchTab('tab-boys', this)">2027–2028 男子部署</button>
     <button class="tab-btn" onclick="switchTab('tab-girls', this)">2027–2028 女子部署</button>
     <button class="tab-btn" onclick="switchTab('tab-plan', this)">選拔標準 ＆ 訓練計劃</button>
@@ -502,8 +734,87 @@
 
 <main class="container">
 
+  <!-- ==================== TAB 0: 1月賽事時間表（學界＆陸運會） ==================== -->
+  <div id="tab-schedule" class="tab-pane active">
+
+  <section class="section" id="sec-schedule">
+    <div class="section-header">
+      <h2><span class="sec-num">00</span> 2027 年 1 月越野跑隊賽事總時間表（學界田徑 ＆ 校內陸運會）</h2>
+      <span class="section-sub">涵蓋 2027-01-18 至 2027-01-26｜全隊 25 名成員完整出賽安排</span>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">賽事橫跨日期</div>
+        <div class="kpi-val">5 個比賽日</div>
+        <div class="kpi-note">學界 D3A2：1/18、1/21、1/26（灣仔運動場）<br>校內陸運會：1/19、1/20</div>
+      </div>
+      <div class="kpi-card teal">
+        <div class="kpi-label">參賽越野隊員</div>
+        <div class="kpi-val">25 位成員</div>
+        <div class="kpi-note">全隊 25 人出戰校內陸運會；其中 <strong>10 人</strong>兼戰學界田徑 D3A2</div>
+      </div>
+      <div class="kpi-card amber">
+        <div class="kpi-label">學界田徑（D3A2）賽次</div>
+        <div class="kpi-val">22 個賽次</div>
+        <div class="kpi-note">涵蓋 200m、400m、800m、1500m、5000m、跳高、鉛球（含晉級複／決賽）</div>
+      </div>
+      <div class="kpi-card red">
+        <div class="kpi-label">校內陸運會賽次</div>
+        <div class="kpi-val">83 個時段</div>
+        <div class="kpi-note">全隊共報考 69 個單項（含 60m／100m／200m 晉級決賽時段）</div>
+      </div>
+    </div>
+
+    <div class="callout callout-amber">
+      <strong>⚡ 雙線作戰 ＆ 撞項重點提醒：</strong>
+      <ul style="margin:6px 0 0 18px; padding:0;">
+        <li><strong>連續四日作戰（1/18 學界初賽 → 1/19–20 校內陸運會 → 1/21 學界複／決賽）</strong>：<code>4T16 張學能</code>、<code>5W27 成鎮揚</code>、<code>2W27 梁鎧駿</code>、<code>2T27 李卓謙</code>、<code>5T18 袁穎蕎</code>。請提醒同學注意熱身、賽後拉筋恢復及合理分配體力。</li>
+        <li><strong>1/19（二）上午 09:15–09:55 田項與 800m 時間緊接</strong>：<code>5W14 陳柏宇</code>（鐵餅＋800m）、<code>4K23 孫培毅</code>（跳高＋800m）、<code>1W27 郭銘津</code>（跳遠＋800m）、<code>5P04 鄭得生</code>（鉛球＋800m），屆時請預先向田項裁判報備兼項。</li>
+        <li><strong>組別備註</strong>：<code>4K05 黎鎧滺</code> 及 <code>4W07 譚可馨</code> 於越野賽屬女子甲組，於今次學界田徑及校內陸運會均出戰<strong>女子乙組（女乙 / Girls B）</strong>。</li>
+      </ul>
+    </div>
+
+    <div class="sched-toolbar">
+      <div class="view-switch">
+        <button class="view-btn active" id="btnViewDate" onclick="setSchedView('date')">📅 按日期時間表</button>
+        <button class="view-btn" id="btnViewMember" onclick="setSchedView('member')">👤 按隊員個人行程</button>
+      </div>
+      <div class="sched-controls">
+        <button class="sched-pill active" data-stype="all" onclick="setSchedType('all', this)">全部賽事</button>
+        <button class="sched-pill hkssf-pill" data-stype="hkssf" onclick="setSchedType('hkssf', this)">🏅 學界田徑 (1/18,21,26)</button>
+        <button class="sched-pill school-pill" data-stype="school" onclick="setSchedType('school', this)">🏫 校內陸運會 (1/19,20)</button>
+        <input type="text" class="sched-search" id="schedSearch" placeholder="🔍 搜尋姓名／班別／項目..." oninput="renderSchedule()">
+      </div>
+    </div>
+
+    <div class="sched-controls" style="margin-bottom:14px;" id="dateFilterBar">
+      <span style="font-size:13px; color:var(--muted); font-weight:700;">日期篩選：</span>
+      <button class="sched-pill active" data-sdate="all" onclick="setSchedDate('all', this)">全部 5 日</button>
+      <button class="sched-pill" data-sdate="2027-01-18" onclick="setSchedDate('2027-01-18', this)">1/18 (一) 學界</button>
+      <button class="sched-pill" data-sdate="2027-01-19" onclick="setSchedDate('2027-01-19', this)">1/19 (二) 陸運會</button>
+      <button class="sched-pill" data-sdate="2027-01-20" onclick="setSchedDate('2027-01-20', this)">1/20 (三) 陸運會</button>
+      <button class="sched-pill" data-sdate="2027-01-21" onclick="setSchedDate('2027-01-21', this)">1/21 (四) 學界</button>
+      <button class="sched-pill" data-sdate="2027-01-26" onclick="setSchedDate('2027-01-26', this)">1/26 (二) 學界</button>
+    </div>
+
+    <div class="sched-controls" style="margin-bottom:18px;">
+      <span style="font-size:13px; color:var(--muted); font-weight:700;">越野組別：</span>
+      <button class="sched-pill active" data-sgrade="all" onclick="setSchedGrade('all', this)">全部隊員 (25)</button>
+      <button class="sched-pill" data-sgrade="Boys A Grade" onclick="setSchedGrade('Boys A Grade', this)">男甲 (6)</button>
+      <button class="sched-pill" data-sgrade="Boys B Grade" onclick="setSchedGrade('Boys B Grade', this)">男乙 (6)</button>
+      <button class="sched-pill" data-sgrade="Boys C Grade" onclick="setSchedGrade('Boys C Grade', this)">男丙 (7)</button>
+      <button class="sched-pill" data-sgrade="Girls A Grade" onclick="setSchedGrade('Girls A Grade', this)">女子組 (6)</button>
+      <button class="sched-pill hkssf-pill" data-sgrade="DUAL" onclick="setSchedGrade('DUAL', this)">⚡ 僅看雙線作戰 (10)</button>
+    </div>
+
+    <div id="schedContainer"></div>
+  </section>
+
+  </div>
+
   <!-- ==================== TAB 1: 2026-2027 賽事檢討 ==================== -->
-  <div id="tab-review" class="tab-pane active">
+  <div id="tab-review" class="tab-pane">
 
   <!-- SECTION 1 -->
   <section class="section" id="sec1">
@@ -1870,7 +2181,7 @@
       document.querySelectorAll('.tab-pane').forEach(p => p.classList.add('active'));
     } else {
       const firstBtn = document.querySelector('.tab-btn');
-      switchTab('tab-review', firstBtn);
+      switchTab('tab-schedule', firstBtn);
     }
   }
 
@@ -1951,6 +2262,205 @@
     v.textContent = msg;
     v.style.color = color;
   }
+
+  // === 2027年1月賽事時間表資料與互動邏輯 ===
+  const XC_MEMBERS = [{"xcGrade": "Boys A Grade", "cls": "4T", "name": "張學能", "no": "16", "athGroup": "男甲", "house": "信社", "hasHKSSF": true, "events": [{"date": "2027-01-18", "time": "15:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 1500m", "round": "初賽", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "12:30", "ret": "", "period": "下午", "note": "灣仔運動場"}, {"date": "2027-01-19", "time": "09:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲800米", "round": "初", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 跳遠", "round": "初", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:45", "type": "school", "typeLabel": "校內陸運會", "event": "男甲1500米", "round": "初", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-21", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 1500m", "round": "決賽 (如晉級)", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "10:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 5000m", "round": "決賽", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}]}, {"xcGrade": "Boys A Grade", "cls": "5K", "name": "沈柏綸", "no": "28", "athGroup": "男甲", "house": "愛社", "hasHKSSF": false, "events": [{"date": "2027-01-20", "time": "08:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲110米跨欄", "round": "初", "cls": "5K", "no": "28", "name": "沈柏綸", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 三級跳遠", "round": "初", "cls": "5K", "no": "28", "name": "沈柏綸", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:45", "type": "school", "typeLabel": "校內陸運會", "event": "男甲400米", "round": "初", "cls": "5K", "no": "28", "name": "沈柏綸", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Boys A Grade", "cls": "5T", "name": "黃浩鋒", "no": "29", "athGroup": "男甲", "house": "德社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 跳遠", "round": "初", "cls": "5T", "no": "29", "name": "黃浩鋒", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 三級跳遠", "round": "初", "cls": "5T", "no": "29", "name": "黃浩鋒", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:45", "type": "school", "typeLabel": "校內陸運會", "event": "男甲400米", "round": "初", "cls": "5T", "no": "29", "name": "黃浩鋒", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Boys A Grade", "cls": "5W", "name": "成鎮揚", "no": "27", "athGroup": "男甲", "house": "信社", "hasHKSSF": true, "events": [{"date": "2027-01-18", "time": "15:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 1500m", "round": "初賽", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "12:30", "ret": "", "period": "下午", "note": "灣仔運動場"}, {"date": "2027-01-19", "time": "09:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲800米", "round": "初", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:45", "type": "school", "typeLabel": "校內陸運會", "event": "男甲1500米", "round": "初", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-21", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 1500m", "round": "決賽 (如晉級)", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "10:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 5000m", "round": "決賽", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}]}, {"xcGrade": "Boys A Grade", "cls": "5W", "name": "陳柏宇", "no": "14", "athGroup": "男甲", "house": "德社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 鐵餅", "round": "初", "cls": "5W", "no": "14", "name": "陳柏宇", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲800米", "round": "初", "cls": "5W", "no": "14", "name": "陳柏宇", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "11:00", "type": "school", "typeLabel": "校內陸運會", "event": "男甲200米", "round": "初", "cls": "5W", "no": "14", "name": "陳柏宇", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:10", "type": "school", "typeLabel": "校內陸運會", "event": "男甲200米", "round": "決 (如晉級)", "cls": "5W", "no": "14", "name": "陳柏宇", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": "如晉級"}]}, {"xcGrade": "Boys A Grade", "cls": "5W", "name": "何綽朗", "no": "17", "athGroup": "男甲", "house": "慕社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 鐵餅", "round": "初", "cls": "5W", "no": "17", "name": "何綽朗", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 跳遠", "round": "初", "cls": "5W", "no": "17", "name": "何綽朗", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "08:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲110米跨欄", "round": "初", "cls": "5W", "no": "17", "name": "何綽朗", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Boys B Grade", "cls": "3T", "name": "施諾衡", "no": "29", "athGroup": "男乙", "house": "愛社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男乙800米", "round": "初", "cls": "3T", "no": "29", "name": "施諾衡", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鐵餅", "round": "初", "cls": "3T", "no": "29", "name": "施諾衡", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙400米", "round": "初", "cls": "3T", "no": "29", "name": "施諾衡", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Boys B Grade", "cls": "4K", "name": "孫培毅", "no": "23", "athGroup": "男乙", "house": "信社", "hasHKSSF": true, "events": [{"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 跳高", "round": "初", "cls": "4K", "no": "23", "name": "孫培毅", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男乙800米", "round": "初", "cls": "4K", "no": "23", "name": "孫培毅", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙1500米", "round": "初", "cls": "4K", "no": "23", "name": "孫培毅", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-26", "time": "08:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男乙 跳高", "round": "決賽", "cls": "4K", "no": "23", "name": "孫培毅", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}]}, {"xcGrade": "Boys B Grade", "cls": "4P", "name": "李浚希", "no": "24", "athGroup": "男乙", "house": "義社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 跳高", "round": "初", "cls": "4P", "no": "24", "name": "李浚希", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "12:15", "type": "school", "typeLabel": "校內陸運會", "event": "男乙100米", "round": "初", "cls": "4P", "no": "24", "name": "李浚希", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:45", "type": "school", "typeLabel": "校內陸運會", "event": "男乙100米", "round": "決 (如晉級)", "cls": "4P", "no": "24", "name": "李浚希", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "義社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙1500米", "round": "初", "cls": "4P", "no": "24", "name": "李浚希", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Boys B Grade", "cls": "4T", "name": "林誠躍", "no": "26", "athGroup": "男乙", "house": "信社", "hasHKSSF": true, "events": [{"date": "2027-01-18", "time": "13:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男乙 鉛球", "round": "決賽", "cls": "4T", "no": "26", "name": "林誠躍", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "10:05", "ret": "", "period": "第4-9堂", "note": "灣仔運動場"}, {"date": "2027-01-19", "time": "13:45", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鉛球", "round": "初", "cls": "4T", "no": "26", "name": "林誠躍", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鐵餅", "round": "初", "cls": "4T", "no": "26", "name": "林誠躍", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙400米", "round": "初", "cls": "4T", "no": "26", "name": "林誠躍", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Boys B Grade", "cls": "4W", "name": "林睿濠", "no": "22", "athGroup": "男乙", "house": "仁社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男乙800米", "round": "初", "cls": "4W", "no": "22", "name": "林睿濠", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鐵餅", "round": "初", "cls": "4W", "no": "22", "name": "林睿濠", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙1500米", "round": "初", "cls": "4W", "no": "22", "name": "林睿濠", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Boys B Grade", "cls": "4W", "name": "林瑋聯", "no": "21", "athGroup": "男乙", "house": "信社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男乙800米", "round": "初", "cls": "4W", "no": "21", "name": "林瑋聯", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鐵餅", "round": "初", "cls": "4W", "no": "21", "name": "林瑋聯", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙400米", "round": "初", "cls": "4W", "no": "21", "name": "林瑋聯", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Boys C Grade", "cls": "1K", "name": "林恩樂", "no": "27", "athGroup": "男丙", "house": "德社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "15:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙60米", "round": "初", "cls": "1K", "no": "27", "name": "林恩樂", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男丙壘球", "round": "初", "cls": "1K", "no": "27", "name": "林恩樂", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:05", "type": "school", "typeLabel": "校內陸運會", "event": "男丙60米", "round": "決 (如晉級)", "cls": "1K", "no": "27", "name": "林恩樂", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "德社", "leave": "", "ret": "", "period": "", "note": "如晉級"}]}, {"xcGrade": "Boys C Grade", "cls": "1P", "name": "余恬孜", "no": "33", "athGroup": "男丙", "house": "信社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "09:45", "type": "school", "typeLabel": "校內陸運會", "event": "男丙800米", "round": "初", "cls": "1P", "no": "33", "name": "余恬孜", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "初", "cls": "1P", "no": "33", "name": "余恬孜", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "決 (如晉級)", "cls": "1P", "no": "33", "name": "余恬孜", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": "如晉級"}]}, {"xcGrade": "Boys C Grade", "cls": "1T", "name": "黎俊宏", "no": "26", "athGroup": "男丙", "house": "愛社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "11:55", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "初", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "15:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙60米", "round": "初", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:40", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "決 (如晉級)", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男丙壘球", "round": "初", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:05", "type": "school", "typeLabel": "校內陸運會", "event": "男丙60米", "round": "決 (如晉級)", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": "如晉級"}]}, {"xcGrade": "Boys C Grade", "cls": "1W", "name": "郭銘津", "no": "27", "athGroup": "男丙", "house": "愛社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男丙 跳遠", "round": "初", "cls": "1W", "no": "27", "name": "郭銘津", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:45", "type": "school", "typeLabel": "校內陸運會", "event": "男丙800米", "round": "初", "cls": "1W", "no": "27", "name": "郭銘津", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男丙壘球", "round": "初", "cls": "1W", "no": "27", "name": "郭銘津", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Boys C Grade", "cls": "2P", "name": "林鋭希", "no": "25", "athGroup": "男丙", "house": "信社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "初", "cls": "2P", "no": "25", "name": "林鋭希", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "11:55", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "初", "cls": "2P", "no": "25", "name": "林鋭希", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "決 (如晉級)", "cls": "2P", "no": "25", "name": "林鋭希", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "09:40", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "決 (如晉級)", "cls": "2P", "no": "25", "name": "林鋭希", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": "如晉級"}]}, {"xcGrade": "Boys C Grade", "cls": "2T", "name": "李卓謙", "no": "27", "athGroup": "男丙", "house": "信社", "hasHKSSF": true, "events": [{"date": "2027-01-18", "time": "09:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 400m", "round": "初賽", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}, {"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男丙 跳遠", "round": "初", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "11:55", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "初", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:40", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "決 (如晉級)", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "11:25", "type": "school", "typeLabel": "校內陸運會", "event": "男丙400米", "round": "初", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-21", "time": "08:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 400m", "round": "複賽 (如晉級)", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "09:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 400m", "round": "決賽 (如晉級)", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}]}, {"xcGrade": "Boys C Grade", "cls": "2W", "name": "梁鎧駿", "no": "27", "athGroup": "男丙", "house": "愛社", "hasHKSSF": true, "events": [{"date": "2027-01-18", "time": "15:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 1500m", "round": "初賽", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "12:30", "ret": "", "period": "下午", "note": "灣仔運動場"}, {"date": "2027-01-19", "time": "09:45", "type": "school", "typeLabel": "校內陸運會", "event": "男丙800米", "round": "初", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "初", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "決 (如晉級)", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男丙壘球", "round": "初", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-21", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 1500m", "round": "決賽 (如晉級)", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}]}, {"xcGrade": "Girls A Grade", "cls": "4K", "name": "黎鎧滺", "no": "05", "athGroup": "女乙", "house": "慕社", "hasHKSSF": true, "events": [{"date": "2027-01-19", "time": "09:25", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 800米", "round": "初", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "10:20", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 跳遠", "round": "初", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:15", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 1500米", "round": "初", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-21", "time": "09:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女乙 800m", "round": "初賽", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "11:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女乙 800m", "round": "決賽 (如晉級)", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "全日", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女乙 1500m", "round": "決賽", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "全日", "note": "灣仔運動場"}]}, {"xcGrade": "Girls A Grade", "cls": "4W", "name": "譚可馨", "no": "07", "athGroup": "女乙", "house": "仁社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "10:20", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 跳遠", "round": "初", "cls": "4W", "no": "07", "name": "譚可馨", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:15", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 1500米", "round": "初", "cls": "4W", "no": "07", "name": "譚可馨", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:45", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 鐵餅", "round": "初", "cls": "4W", "no": "07", "name": "譚可馨", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Girls A Grade", "cls": "5P", "name": "楊安茹", "no": "18", "athGroup": "女甲", "house": "義社", "hasHKSSF": true, "events": [{"date": "2027-01-19", "time": "13:45", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 跳遠", "round": "初", "cls": "5P", "no": "18", "name": "楊安茹", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:10", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 100米跨欄", "round": "初", "cls": "5P", "no": "18", "name": "楊安茹", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:20", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 400米", "round": "初", "cls": "5P", "no": "18", "name": "楊安茹", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-26", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 1500m", "round": "決賽", "cls": "5P", "no": "18", "name": "楊安茹", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "義社", "leave": "10:05", "ret": "", "period": "第4-9堂", "note": "灣仔運動場"}]}, {"xcGrade": "Girls A Grade", "cls": "5P", "name": "王欣恩", "no": "17", "athGroup": "女甲", "house": "仁社", "hasHKSSF": true, "events": [{"date": "2027-01-19", "time": "09:35", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 800米", "round": "初", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "08:45", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 鐵餅", "round": "初", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:25", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 1500米", "round": "初", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-21", "time": "09:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 800m", "round": "初賽", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "11:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 800m", "round": "決賽 (如晉級)", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}]}, {"xcGrade": "Girls A Grade", "cls": "5P", "name": "鄭得生", "no": "04", "athGroup": "女甲", "house": "信社", "hasHKSSF": false, "events": [{"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 鉛球", "round": "初", "cls": "5P", "no": "04", "name": "鄭得生", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:35", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 800米", "round": "初", "cls": "5P", "no": "04", "name": "鄭得生", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:25", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 1500米", "round": "初", "cls": "5P", "no": "04", "name": "鄭得生", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}]}, {"xcGrade": "Girls A Grade", "cls": "5T", "name": "袁穎蕎", "no": "18", "athGroup": "女甲", "house": "仁社", "hasHKSSF": true, "events": [{"date": "2027-01-18", "time": "14:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 200m", "round": "初賽", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "10:05", "ret": "", "period": "第4-9堂", "note": "灣仔運動場"}, {"date": "2027-01-19", "time": "10:25", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 200米", "round": "初", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "11:40", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 100米", "round": "初", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "13:45", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 跳遠", "round": "初", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "13:55", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 200米", "round": "決 (如晉級)", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "09:35", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 100米", "round": "決 (如晉級)", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-21", "time": "13:15", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 200m", "round": "複賽 (如晉級)", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "11:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 200m", "round": "決賽 (如晉級)", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}]}];
+  const ALL_SLOTS = [{"date": "2027-01-18", "time": "09:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 400m", "round": "初賽", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}, {"date": "2027-01-18", "time": "13:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男乙 鉛球", "round": "決賽", "cls": "4T", "no": "26", "name": "林誠躍", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "10:05", "ret": "", "period": "第4-9堂", "note": "灣仔運動場"}, {"date": "2027-01-18", "time": "14:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 200m", "round": "初賽", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "10:05", "ret": "", "period": "第4-9堂", "note": "灣仔運動場"}, {"date": "2027-01-18", "time": "15:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 1500m", "round": "初賽", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "12:30", "ret": "", "period": "下午", "note": "灣仔運動場"}, {"date": "2027-01-18", "time": "15:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 1500m", "round": "初賽", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "12:30", "ret": "", "period": "下午", "note": "灣仔運動場"}, {"date": "2027-01-18", "time": "15:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 1500m", "round": "初賽", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "12:30", "ret": "", "period": "下午", "note": "灣仔運動場"}, {"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 鉛球", "round": "初", "cls": "5P", "no": "04", "name": "鄭得生", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男丙 跳遠", "round": "初", "cls": "1W", "no": "27", "name": "郭銘津", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男丙 跳遠", "round": "初", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 跳高", "round": "初", "cls": "4K", "no": "23", "name": "孫培毅", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 跳高", "round": "初", "cls": "4P", "no": "24", "name": "李浚希", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 鐵餅", "round": "初", "cls": "5W", "no": "14", "name": "陳柏宇", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:15", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 鐵餅", "round": "初", "cls": "5W", "no": "17", "name": "何綽朗", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:25", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 800米", "round": "初", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:35", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 800米", "round": "初", "cls": "5P", "no": "04", "name": "鄭得生", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:35", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 800米", "round": "初", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:45", "type": "school", "typeLabel": "校內陸運會", "event": "男丙800米", "round": "初", "cls": "1P", "no": "33", "name": "余恬孜", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:45", "type": "school", "typeLabel": "校內陸運會", "event": "男丙800米", "round": "初", "cls": "1W", "no": "27", "name": "郭銘津", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:45", "type": "school", "typeLabel": "校內陸運會", "event": "男丙800米", "round": "初", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男乙800米", "round": "初", "cls": "3T", "no": "29", "name": "施諾衡", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男乙800米", "round": "初", "cls": "4K", "no": "23", "name": "孫培毅", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男乙800米", "round": "初", "cls": "4W", "no": "21", "name": "林瑋聯", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男乙800米", "round": "初", "cls": "4W", "no": "22", "name": "林睿濠", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲800米", "round": "初", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲800米", "round": "初", "cls": "5W", "no": "14", "name": "陳柏宇", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "09:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲800米", "round": "初", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "10:20", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 跳遠", "round": "初", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "10:20", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 跳遠", "round": "初", "cls": "4W", "no": "07", "name": "譚可馨", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "10:25", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 200米", "round": "初", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "初", "cls": "1P", "no": "33", "name": "余恬孜", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "初", "cls": "2P", "no": "25", "name": "林鋭希", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "初", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "11:00", "type": "school", "typeLabel": "校內陸運會", "event": "男甲200米", "round": "初", "cls": "5W", "no": "14", "name": "陳柏宇", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "11:40", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 100米", "round": "初", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "11:55", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "初", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "11:55", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "初", "cls": "2P", "no": "25", "name": "林鋭希", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "11:55", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "初", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "12:15", "type": "school", "typeLabel": "校內陸運會", "event": "男乙100米", "round": "初", "cls": "4P", "no": "24", "name": "李浚希", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "13:45", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 跳遠", "round": "初", "cls": "5P", "no": "18", "name": "楊安茹", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "13:45", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 跳遠", "round": "初", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "13:45", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鉛球", "round": "初", "cls": "4T", "no": "26", "name": "林誠躍", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "13:55", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 200米", "round": "決 (如晉級)", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-19", "time": "14:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "決 (如晉級)", "cls": "1P", "no": "33", "name": "余恬孜", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-19", "time": "14:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "決 (如晉級)", "cls": "2P", "no": "25", "name": "林鋭希", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-19", "time": "14:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙200米", "round": "決 (如晉級)", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-19", "time": "14:10", "type": "school", "typeLabel": "校內陸運會", "event": "男甲200米", "round": "決 (如晉級)", "cls": "5W", "no": "14", "name": "陳柏宇", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鐵餅", "round": "初", "cls": "3T", "no": "29", "name": "施諾衡", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鐵餅", "round": "初", "cls": "4T", "no": "26", "name": "林誠躍", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鐵餅", "round": "初", "cls": "4W", "no": "21", "name": "林瑋聯", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男乙 鐵餅", "round": "初", "cls": "4W", "no": "22", "name": "林睿濠", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 跳遠", "round": "初", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 跳遠", "round": "初", "cls": "5T", "no": "29", "name": "黃浩鋒", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "14:40", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 跳遠", "round": "初", "cls": "5W", "no": "17", "name": "何綽朗", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "15:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙60米", "round": "初", "cls": "1K", "no": "27", "name": "林恩樂", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-19", "time": "15:00", "type": "school", "typeLabel": "校內陸運會", "event": "男丙60米", "round": "初", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "08:45", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 鐵餅", "round": "初", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "08:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲110米跨欄", "round": "初", "cls": "5K", "no": "28", "name": "沈柏綸", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "08:55", "type": "school", "typeLabel": "校內陸運會", "event": "男甲110米跨欄", "round": "初", "cls": "5W", "no": "17", "name": "何綽朗", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:10", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 100米跨欄", "round": "初", "cls": "5P", "no": "18", "name": "楊安茹", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:35", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 100米", "round": "決 (如晉級)", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "09:40", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "決 (如晉級)", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "09:40", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "決 (如晉級)", "cls": "2P", "no": "25", "name": "林鋭希", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "09:40", "type": "school", "typeLabel": "校內陸運會", "event": "男丙100米", "round": "決 (如晉級)", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "09:45", "type": "school", "typeLabel": "校內陸運會", "event": "男乙100米", "round": "決 (如晉級)", "cls": "4P", "no": "24", "name": "李浚希", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "義社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男丙壘球", "round": "初", "cls": "1K", "no": "27", "name": "林恩樂", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男丙壘球", "round": "初", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男丙壘球", "round": "初", "cls": "1W", "no": "27", "name": "郭銘津", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男丙壘球", "round": "初", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 三級跳遠", "round": "初", "cls": "5K", "no": "28", "name": "沈柏綸", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "09:50", "type": "school", "typeLabel": "校內陸運會", "event": "男甲 三級跳遠", "round": "初", "cls": "5T", "no": "29", "name": "黃浩鋒", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:05", "type": "school", "typeLabel": "校內陸運會", "event": "男丙60米", "round": "決 (如晉級)", "cls": "1K", "no": "27", "name": "林恩樂", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "德社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "10:05", "type": "school", "typeLabel": "校內陸運會", "event": "男丙60米", "round": "決 (如晉級)", "cls": "1T", "no": "26", "name": "黎俊宏", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": "如晉級"}, {"date": "2027-01-20", "time": "10:15", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 1500米", "round": "初", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:15", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 1500米", "round": "初", "cls": "4W", "no": "07", "name": "譚可馨", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:25", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 1500米", "round": "初", "cls": "5P", "no": "04", "name": "鄭得生", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:25", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 1500米", "round": "初", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙1500米", "round": "初", "cls": "4K", "no": "23", "name": "孫培毅", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙1500米", "round": "初", "cls": "4P", "no": "24", "name": "李浚希", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙1500米", "round": "初", "cls": "4W", "no": "22", "name": "林睿濠", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:45", "type": "school", "typeLabel": "校內陸運會", "event": "女乙 鐵餅", "round": "初", "cls": "4W", "no": "07", "name": "譚可馨", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "仁社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:45", "type": "school", "typeLabel": "校內陸運會", "event": "男甲1500米", "round": "初", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "10:45", "type": "school", "typeLabel": "校內陸運會", "event": "男甲1500米", "round": "初", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:20", "type": "school", "typeLabel": "校內陸運會", "event": "女甲 400米", "round": "初", "cls": "5P", "no": "18", "name": "楊安茹", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "義社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:25", "type": "school", "typeLabel": "校內陸運會", "event": "男丙400米", "round": "初", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙400米", "round": "初", "cls": "3T", "no": "29", "name": "施諾衡", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙400米", "round": "初", "cls": "4T", "no": "26", "name": "林誠躍", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:35", "type": "school", "typeLabel": "校內陸運會", "event": "男乙400米", "round": "初", "cls": "4W", "no": "21", "name": "林瑋聯", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:45", "type": "school", "typeLabel": "校內陸運會", "event": "男甲400米", "round": "初", "cls": "5K", "no": "28", "name": "沈柏綸", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "愛社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-20", "time": "11:45", "type": "school", "typeLabel": "校內陸運會", "event": "男甲400米", "round": "初", "cls": "5T", "no": "29", "name": "黃浩鋒", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "德社", "leave": "", "ret": "", "period": "", "note": ""}, {"date": "2027-01-21", "time": "08:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 400m", "round": "複賽 (如晉級)", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-21", "time": "09:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女乙 800m", "round": "初賽", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-21", "time": "09:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 800m", "round": "初賽", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-21", "time": "13:15", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 200m", "round": "複賽 (如晉級)", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-21", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 1500m", "round": "決賽 (如晉級)", "cls": "2W", "no": "27", "name": "梁鎧駿", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "愛社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-21", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 1500m", "round": "決賽 (如晉級)", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-21", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 1500m", "round": "決賽 (如晉級)", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "", "period": "陸運會翌日假期", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "08:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男乙 跳高", "round": "決賽", "cls": "4K", "no": "23", "name": "孫培毅", "xcGrade": "Boys B Grade", "athGroup": "男乙", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "09:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男丙 400m", "round": "決賽 (如晉級)", "cls": "2T", "no": "27", "name": "李卓謙", "xcGrade": "Boys C Grade", "athGroup": "男丙", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "10:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 5000m", "round": "決賽", "cls": "4T", "no": "16", "name": "張學能", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "10:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "男甲 5000m", "round": "決賽", "cls": "5W", "no": "27", "name": "成鎮揚", "xcGrade": "Boys A Grade", "athGroup": "男甲", "house": "信社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "11:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女乙 800m", "round": "決賽 (如晉級)", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "全日", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "11:00", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 800m", "round": "決賽 (如晉級)", "cls": "5P", "no": "17", "name": "王欣恩", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "11:45", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 200m", "round": "決賽 (如晉級)", "cls": "5T", "no": "18", "name": "袁穎蕎", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "仁社", "leave": "", "ret": "13:40", "period": "上午", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女乙 1500m", "round": "決賽", "cls": "4K", "no": "05", "name": "黎鎧滺", "xcGrade": "Girls A Grade", "athGroup": "女乙", "house": "慕社", "leave": "", "ret": "", "period": "全日", "note": "灣仔運動場"}, {"date": "2027-01-26", "time": "13:30", "type": "hkssf", "typeLabel": "學界田徑 (D3A2)", "event": "女甲 1500m", "round": "決賽", "cls": "5P", "no": "18", "name": "楊安茹", "xcGrade": "Girls A Grade", "athGroup": "女甲", "house": "義社", "leave": "10:05", "ret": "", "period": "第4-9堂", "note": "灣仔運動場"}];
+  const DAY_META = {
+    '2027-01-18': { title: '2027-01-18（星期一）｜學界田徑 D3A2 Day 1', sub: '地點：灣仔運動場｜校內陸運會前一日（Day E）', cls: 'hkssf' },
+    '2027-01-19': { title: '2027-01-19（星期二）｜校內陸運會 Day 1', sub: '全體 25 名越野跑隊成員出賽', cls: 'school' },
+    '2027-01-20': { title: '2027-01-20（星期三）｜校內陸運會 Day 2', sub: '全體越野跑隊成員出賽（含 1500m、400m 及短跑決賽）', cls: 'school' },
+    '2027-01-21': { title: '2027-01-21（星期四）｜學界田徑 D3A2 Day 2', sub: '地點：灣仔運動場｜陸運會翌日假期（無須請假）', cls: 'hkssf' },
+    '2027-01-26': { title: '2027-01-26（星期二）｜學界田徑 D3A2 Day 3（決賽日）', sub: '地點：灣仔運動場｜各項決賽日', cls: 'hkssf' }
+  };
+  const DUAL_NAMES = new Set(XC_MEMBERS.filter(m => m.hasHKSSF).map(m => m.cls + m.name));
+
+  let schedView = 'date';
+  let schedType = 'all';
+  let schedDate = 'all';
+  let schedGrade = 'all';
+
+  function setSchedView(v) {
+    schedView = v;
+    document.getElementById('btnViewDate').classList.toggle('active', v === 'date');
+    document.getElementById('btnViewMember').classList.toggle('active', v === 'member');
+    document.getElementById('dateFilterBar').style.display = v === 'date' ? 'flex' : 'none';
+    renderSchedule();
+  }
+
+  function setSchedType(t, btn) {
+    schedType = t;
+    document.querySelectorAll('[data-stype]').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    renderSchedule();
+  }
+
+  function setSchedDate(d, btn) {
+    schedDate = d;
+    document.querySelectorAll('[data-sdate]').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    renderSchedule();
+  }
+
+  function setSchedGrade(g, btn) {
+    schedGrade = g;
+    document.querySelectorAll('[data-sgrade]').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    renderSchedule();
+  }
+
+  function matchSlot(s, q) {
+    if (schedType !== 'all' && s.type !== schedType) return false;
+    if (schedView === 'date' && schedDate !== 'all' && s.date !== schedDate) return false;
+    if (schedGrade === 'DUAL') {
+      if (!DUAL_NAMES.has(s.cls + s.name)) return false;
+    } else if (schedGrade !== 'all' && s.xcGrade !== schedGrade) {
+      return false;
+    }
+    if (q) {
+      const hay = (s.cls + s.no + ' ' + s.name + ' ' + s.event + ' ' + s.round + ' ' + s.athGroup + ' ' + s.date + ' ' + s.typeLabel).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }
+
+  function renderSchedule() {
+    const container = document.getElementById('schedContainer');
+    const q = (document.getElementById('schedSearch').value || '').trim().toLowerCase();
+
+    if (schedView === 'date') {
+      const filtered = ALL_SLOTS.filter(s => matchSlot(s, q));
+      if (!filtered.length) {
+        container.innerHTML = '<div class="sched-empty">沒有符合篩選條件的賽程紀錄。</div>';
+        return;
+      }
+      const dates = ['2027-01-18', '2027-01-19', '2027-01-20', '2027-01-21', '2027-01-26'];
+      let html = '';
+      dates.forEach(dt => {
+        const daySlots = filtered.filter(s => s.date === dt);
+        if (!daySlots.length) return;
+        const meta = DAY_META[dt];
+        const isHKSSF = meta.cls === 'hkssf';
+
+        // Group by (time, event, round)
+        const groups = [];
+        const gMap = new Map();
+        daySlots.forEach(s => {
+          const key = s.time + '|' + s.event + '|' + s.round;
+          if (!gMap.has(key)) {
+            const g = { time: s.time, event: s.event, round: s.round, type: s.type, items: [] };
+            gMap.set(key, g);
+            groups.push(g);
+          }
+          gMap.get(key).items.push(s);
+        });
+
+        html += `<div class="day-block">
+          <div class="day-banner ${meta.cls}">
+            <div class="day-banner-left">
+              <span>${isHKSSF ? '🏅' : '🏫'}</span>
+              <span>${meta.title}</span>
+            </div>
+            <div class="day-banner-meta">${meta.sub}（共 ${daySlots.length} 人次）</div>
+          </div>
+          <div class="table-wrap" style="margin:0; border:none; border-radius:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:78px;">時間</th>
+                  <th style="width:190px;">比賽項目</th>
+                  <th>參賽越野隊員</th>
+                  ${isHKSSF ? '<th style="width:210px;">早退／回校／請假安排</th>' : ''}
+                </tr>
+              </thead>
+              <tbody>`;
+
+        groups.forEach(g => {
+          const isFinal = g.round.includes('決');
+          const rndBadge = `<span class="badge-rnd ${isFinal ? 'final' : ''}">${g.round}</span>`;
+          const chips = g.items.map(it => {
+            const isDual = DUAL_NAMES.has(it.cls + it.name);
+            return `<span class="ath-chip ${isDual ? 'dual' : ''}">${it.cls}${it.no} <strong>${it.name}</strong></span>`;
+          }).join('');
+
+          let leaveCol = '';
+          if (isHKSSF) {
+            const leaveParts = g.items.map(it => {
+              const parts = [];
+              if (it.leave) parts.push('早退 ' + it.leave);
+              if (it.ret) parts.push('回校 ' + it.ret);
+              if (it.period) parts.push(it.period);
+              const txt = parts.length ? parts.join('｜') : '—';
+              return g.items.length > 1 ? `<div><strong>${it.name}</strong>：${txt}</div>` : txt;
+            }).join('');
+            leaveCol = `<td style="font-size:12.5px; color:#475569;">${leaveParts}</td>`;
+          }
+
+          html += `<tr>
+            <td style="font-weight:800; color:var(--navy); font-family:monospace;">${g.time}</td>
+            <td><strong>${g.event}</strong>${rndBadge}</td>
+            <td>${chips}</td>
+            ${leaveCol}
+          </tr>`;
+        });
+
+        html += `</tbody></table></div></div>`;
+      });
+      container.innerHTML = html;
+    } else {
+      // Member view
+      const members = XC_MEMBERS.filter(m => {
+        if (schedGrade === 'DUAL' && !m.hasHKSSF) return false;
+        if (schedGrade !== 'all' && schedGrade !== 'DUAL' && m.xcGrade !== schedGrade) return false;
+        const evs = m.events.filter(s => matchSlot(s, q));
+        if (q) {
+          const mHay = (m.cls + m.no + ' ' + m.name + ' ' + m.athGroup + ' ' + m.house).toLowerCase();
+          return mHay.includes(q) || evs.length > 0;
+        }
+        return evs.length > 0;
+      });
+      if (!members.length) {
+        container.innerHTML = '<div class="sched-empty">沒有符合篩選條件的隊員紀錄。</div>';
+        return;
+      }
+      let html = '<div class="ath-grid">';
+      members.forEach(m => {
+        const evs = m.events.filter(s => schedType === 'all' || s.type === schedType);
+        const gradeLabel = m.xcGrade.replace('Boys A Grade','男甲').replace('Boys B Grade','男乙').replace('Boys C Grade','男丙').replace('Girls A Grade','女甲');
+        const diffNote = (gradeLabel !== m.athGroup) ? `（田徑：${m.athGroup}）` : '';
+        html += `<div class="ath-card ${m.hasHKSSF ? 'dual' : ''}">
+          <div class="ath-card-head">
+            <div>
+              <div class="ath-card-name">${m.cls}${m.no} ${m.name}</div>
+              <div class="ath-card-sub">越野：${gradeLabel}${diffNote}｜${m.house}</div>
+            </div>
+            <div>
+              ${m.hasHKSSF ? '<span class="badge-type badge-dual">🏅 學界＋校內</span>' : '<span class="badge-type badge-school">🏫 校內陸運會</span>'}
+            </div>
+          </div>
+          <ul class="ath-ev-list">`;
+        evs.forEach(ev => {
+          const dtShort = ev.date.slice(5);
+          const typeTag = ev.type === 'hkssf'
+            ? '<span class="badge-type badge-hkssf">學界</span>'
+            : '<span class="badge-type badge-school">校內</span>';
+          const leaveInfo = (ev.type === 'hkssf' && (ev.leave || ev.ret || ev.period))
+            ? `<div style="font-size:11.5px; color:#64748b; margin-top:2px;">${[ev.leave ? '早退 '+ev.leave : '', ev.ret ? '回校 '+ev.ret : '', ev.period].filter(Boolean).join('｜')}</div>`
+            : '';
+          html += `<li>
+            <span class="ev-dt">${dtShort} ${ev.time}</span>
+            <div>${typeTag} <strong>${ev.event}</strong> <span class="badge-rnd ${ev.round.includes('決') ? 'final' : ''}">${ev.round}</span>${leaveInfo}</div>
+          </li>`;
+        });
+        html += `</ul></div>`;
+      });
+      html += '</div>';
+      container.innerHTML = html;
+    }
+  }
+
+  renderSchedule();
+
 </script>
 </body>
 </html>
